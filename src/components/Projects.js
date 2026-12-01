@@ -27,6 +27,7 @@ const Projects = () => {
         en: "Modern real estate management system developed with React and Vite. Includes property administration, analytical dashboard, user management, and responsive Material-UI design."
       },
       image: "/Projects/InmoSoft.jpg",
+      hoverImage: "/Projects/InmoSoftM.jpg",
       technologies: ["React", "TypeScript", "Vite", "Material-UI", "Node.js", "PostgreSQL"],
       liveUrl: "https://inmosofts.vercel.app/",
       status: "ready",
@@ -360,6 +361,7 @@ const Projects = () => {
         en: "Personal financial management web application featuring expense analysis, budgets, dynamic charts, and financial planning."
       },
       image: "/Projects/my_Finanzas_App.jpg",
+      hoverImage: "/Projects/my_Finanzas_App M.jpg",
       technologies: ["React", "Node.js", "MongoDB", "Chart.js", "Firebase Auth"],
       liveUrl: "https://jn-finanza-web.vercel.app/",
       status: "ready",
@@ -445,12 +447,30 @@ const Projects = () => {
     ? projects
     : projects.filter(project => project.mainCategory === activeCategory);
 
-  const renderProjectCard = (project, isFeatured = false) => (
-    <div key={`${isFeatured ? 'feat-' : ''}${project.id}`} className={`project-card ${isFeatured ? 'featured-card' : ''}`}>
-      <div className="project-image">
-        {isFeatured && <span className="featured-badge">★ {t('featuredBadge')}</span>}
-        <img src={project.image} alt={project.title} />
-        <div className="project-overlay">
+  const getDefaultHoverImage = (imagePath) => {
+    if (!imagePath) return null;
+    const dotIndex = imagePath.lastIndexOf('.');
+    if (dotIndex === -1) return null;
+    return `${imagePath.slice(0, dotIndex)}m${imagePath.slice(dotIndex)}`;
+  };
+
+  const renderProjectCard = (project, isFeatured = false) => {
+    const hoverSrc = project.hoverImage || getDefaultHoverImage(project.image);
+
+    return (
+      <div key={`${isFeatured ? 'feat-' : ''}${project.id}`} className={`project-card ${isFeatured ? 'featured-card' : ''}`}>
+        <div className="project-image">
+          {isFeatured && <span className="featured-badge">★ {t('featuredBadge')}</span>}
+          <img src={project.image} alt={project.title} className="project-img-primary" />
+          {hoverSrc && (
+            <img
+              src={hoverSrc}
+              alt={`${project.title} mockup`}
+              className="project-img-hover"
+              onError={(e) => { e.currentTarget.style.display = 'none'; }}
+            />
+          )}
+          <div className="project-overlay">
           <div className="project-links">
             {project.liveUrl && project.liveUrl !== '#' ? (
               <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="btn btn-sm">
@@ -491,7 +511,8 @@ const Projects = () => {
         </div>
       </div>
     </div>
-  );
+    );
+  };
 
   return (
     <section id="projects" className="projects">
