@@ -95,3 +95,22 @@ Cuando tengas la imagen de cada proyecto, guárdala en `c:\Users\57312\Documents
 - `Confirmar.png`
 - `Generador_QR.png`
 - `Control_Gafas_EIHFA.png`
+
+### Promt
+
+Analiza este proyecto (README, dependencias, módulos principales, paleta de colores y logotipo existente en el repositorio) y genera todo el paquete de imágenes necesario para publicarlo en Google Play Store y en la web de portafolio de desarrollador (IngNavs).
+
+Usa Python + Pillow en un entorno virtual temporal (sin modificar las dependencias del proyecto) y guarda todos los archivos dentro de la carpeta `play_store_assets/`:
+
+### Parte 1: Assets para Google Play Store
+1. `00_app_icon_512x512.png` (512 × 512 px, PNG 32-bit): Ícono principal basado en el logo del proyecto.
+2. `01_feature_graphic_1024x500.png` (1024 × 500 px, PNG): Gráfico de funciones con logo, nombre de la app, propuesta de valor y 4 chips de características reales.
+3. `phone_screenshots_1080x1920/` (6 capturas verticales 1080 × 1920 px, PNG): Mockups de smartphone mostrando los 6 módulos/flujos principales reales del sistema con titular promocional arriba y UI coherente con la paleta del proyecto.
+4. `tablet_screenshots_1920x1200/` (1 captura horizontal 1920 × 1200 px, PNG): Vista ejecutiva adaptada a pantalla amplia de tablet.
+
+### Parte 2: Imágenes para Portafolio de Desarrollador (IngNavs) en `play_store_assets/ingnavs_portfolio/`
+Genera 2 imágenes en formato `.jpg` optimizado con peso estrictamente menor a **250 KB** cada una, estética SaaS / Estudio (fondo limpio minimalista oscuro o degradado suave con iluminación de estudio y sombras sutiles), paleta acorde al sector de la app, **15% de margen libre (Safe Zone)** en todos los bordes (especialmente arriba y abajo para evitar recortes en tarjetas web o `1024 × 500`), **cero badges o logos en las esquinas** (el portafolio ya superpone etiquetas y overlays) y **cero texto ilegible o marcas de agua**:
+1. `01_ingnavs_mockup_perspectiva.jpg` (1280 × 800 px, < 250 KB): Mockup en perspectiva 3D de un laptop moderno + smartphone flotando mostrando la interfaz representativa del proyecto (no pantallazos planos), con sombras suaves y 100% dentro de la zona segura del 15%.
+2. `02_ingnavs_banner_principal.jpg` (1024 × 500 px, < 250 KB): Banner principal con el logo de la app, nombre, descripción breve de qué trata y 4 características principales, todo centrado dentro de la zona segura del 15%.
+
+Al finalizar, verifica visualmente las imágenes generadas y reporta las rutas y tamaños en KB de cada archivo.
