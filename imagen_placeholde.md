@@ -59,7 +59,11 @@ Professional SaaS and mobile app showcase mockup for "[NOMBRE_DEL_PROYECTO]", a 
 
 ## 5. Nombres exactos para reemplazar en `Ing_Navs/public/Projects/`
 
-Cuando tengas la imagen de cada proyecto, guárdala en `c:\Users\57312\Documents\Tecnoparque\Ing_Navs\public\Projects\` reemplazando el archivo correspondiente:
+Cada tarjeta soporta **dos imágenes** con transición automática al pasar el mouse:
+- **Imagen principal (Banner con logo):** usa el nombre exacto de la lista (ej. `Usocoello.png` o `Grupo_Ceiba.jpg`).
+- **Imagen secundaria (Mockup 3D en hover):** usa el mismo nombre + **`m` minúscula** antes de la extensión (ej. `Usocoellom.png` o `Grupo_Ceibam.jpg`).
+
+Guárdalas en `c:\Users\57312\Documents\Tecnoparque\Ing_Navs\public\Projects\` manteniendo la misma extensión del archivo listado:
 
 ### Software Empresarial
 - `Usocoello.png`
