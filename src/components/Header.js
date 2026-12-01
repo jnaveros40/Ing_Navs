@@ -7,10 +7,6 @@ const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const { t } = useLanguage();
 
-  const toggleMenu = () => {
-    setIsMenuOpen(!isMenuOpen);
-  };
-
   const closeMenu = () => {
     setIsMenuOpen(false);
   };
@@ -30,10 +26,10 @@ const Header = () => {
         </div>
         
         <ul className={`nav-links ${isMenuOpen ? 'nav-links-open' : ''}`}>
+          <li><a href="#experience" onClick={closeMenu}>{t('experience')}</a></li>
+          <li><a href="#projects" onClick={closeMenu}>{t('projects')}</a></li>
           <li><a href="#about" onClick={closeMenu}>{t('about')}</a></li>
           <li><a href="#skills" onClick={closeMenu}>{t('skills')}</a></li>
-          <li><a href="#projects" onClick={closeMenu}>{t('projects')}</a></li>
-          <li><a href="#experience" onClick={closeMenu}>{t('experience')}</a></li>
           <li><a href="#contact" onClick={closeMenu}>{t('contact')}</a></li>
         </ul>
       </nav>

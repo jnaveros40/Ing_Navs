@@ -84,6 +84,11 @@ const translations = {
     // Projects section
     projectsTitle: "Portafolio de Soluciones",
     projectsSubtitle: "Plataformas reales desarrolladas por IngNavs con tecnologías modernas y mejores prácticas",
+    featuredTitle: "Casos de Éxito Destacados",
+    featuredSubtitle: "Soluciones en producción que impulsan negocios reales",
+    featuredBadge: "Caso de Éxito",
+    quoteSimilar: "Cotizar similar",
+    whatsappFloatLabel: "Cotizar por WhatsApp",
     viewApp: "Ver aplicativo",
     viewRepo: "Ver repositorio",
     noLiveDemo: "Software / Hardware Especializado",
@@ -204,6 +209,11 @@ const translations = {
     // Projects section
     projectsTitle: "Solutions Portfolio",
     projectsSubtitle: "Real-world platforms built by IngNavs with modern technologies and best practices",
+    featuredTitle: "Featured Case Studies",
+    featuredSubtitle: "Production-ready solutions driving real business results",
+    featuredBadge: "Case Study",
+    quoteSimilar: "Request Similar",
+    whatsappFloatLabel: "Chat on WhatsApp",
     viewApp: "View App",
     viewRepo: "View Repo",
     noLiveDemo: "Specialized Software / Hardware",

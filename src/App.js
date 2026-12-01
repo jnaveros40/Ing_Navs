@@ -7,6 +7,7 @@ import Experience from './components/Experience';
 import Education from './components/Education';
 import Contact from './components/Contact';
 import PWAInstallPrompt from './components/PWAInstallPrompt';
+import WhatsAppFloat from './components/WhatsAppFloat';
 import { LanguageProvider } from './contexts/LanguageContext';
 
 function App() {
@@ -15,13 +16,14 @@ function App() {
       <div className="App">
         <Header />
         <main>
-          <About />
-          <Skills />
-          <Projects />
           <Experience />
+          <Projects />
+          <About />
           <Education />
+          <Skills />
           <Contact />
         </main>
+        <WhatsAppFloat />
         <PWAInstallPrompt />
       </div>
     </LanguageProvider>

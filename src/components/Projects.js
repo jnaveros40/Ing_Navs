@@ -21,6 +21,7 @@ const Projects = () => {
     {
       id: 1,
       title: "InmoSofts",
+      featured: true,
       description: {
         es: "Sistema de gestión inmobiliaria moderno desarrollado con React y Vite. Incluye administración de propiedades, dashboard analítico, gestión de usuarios y diseño responsive con Material-UI.",
         en: "Modern real estate management system developed with React and Vite. Includes property administration, analytical dashboard, user management, and responsive Material-UI design."
@@ -35,6 +36,7 @@ const Projects = () => {
     {
       id: 2,
       title: "Grupo Ceiba Colombia",
+      featured: true,
       description: {
         es: "Plataforma web institucional y e-commerce para Grupo Ceiba Colombia, organización BIC de agricultura sostenible. Incluye tienda online con carrito persistente, panel administrativo, chatbot inteligente y SEO avanzado.",
         en: "Institutional web platform and e-commerce for Grupo Ceiba Colombia, a BIC sustainable agriculture organization. Includes online store with persistent cart, admin panel, smart chatbot, and advanced SEO."
@@ -107,6 +109,7 @@ const Projects = () => {
     {
       id: 10,
       title: "Esencia Viva",
+      featured: true,
       description: {
         es: "PWA moderna para la gestión integral de un spa: reserva de citas con calendario interactivo, planes de servicios, panel administrativo y notificaciones automáticas.",
         en: "Modern PWA for comprehensive spa management: interactive appointment booking, service plans, admin dashboard, and automated notifications."
@@ -121,6 +124,7 @@ const Projects = () => {
     {
       id: 11,
       title: "Scouting Goal",
+      featured: true,
       description: {
         es: "Plataforma de scouting deportivo para análisis y seguimiento de jugadores de fútbol con estadísticas avanzadas y visualización de rendimiento.",
         en: "Sports scouting platform for tracking and analyzing soccer players with advanced statistics and performance visualization."
@@ -423,6 +427,15 @@ const Projects = () => {
     }
   ];
 
+  const getQuoteUrl = (projectTitle) => {
+    const text = language === 'es'
+      ? `Hola IngNavs, me interesa cotizar una solución similar a "${projectTitle}".`
+      : `Hello IngNavs, I am interested in a quote for a solution similar to "${projectTitle}".`;
+    return `https://wa.me/573025091063?text=${encodeURIComponent(text)}`;
+  };
+
+  const featuredProjects = projects.filter(p => p.featured);
+
   const getCategoryCount = (categoryId) => {
     if (categoryId === 'all') return projects.length;
     return projects.filter(p => p.mainCategory === categoryId).length;
@@ -432,9 +445,67 @@ const Projects = () => {
     ? projects
     : projects.filter(project => project.mainCategory === activeCategory);
 
+  const renderProjectCard = (project, isFeatured = false) => (
+    <div key={`${isFeatured ? 'feat-' : ''}${project.id}`} className={`project-card ${isFeatured ? 'featured-card' : ''}`}>
+      <div className="project-image">
+        {isFeatured && <span className="featured-badge">★ {t('featuredBadge')}</span>}
+        <img src={project.image} alt={project.title} />
+        <div className="project-overlay">
+          <div className="project-links">
+            {project.liveUrl && project.liveUrl !== '#' ? (
+              <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="btn btn-sm">
+                {project.isRepoLink ? t('viewRepo') : t('viewApp')}
+              </a>
+            ) : (
+              <span className="project-no-demo">{t('noLiveDemo')}</span>
+            )}
+          </div>
+        </div>
+      </div>
+
+      <div className="project-content">
+        <div className="project-header">
+          <div className="project-title-section">
+            <h3>{project.title}</h3>
+            <span className="project-category">{t(project.category)}</span>
+          </div>
+          <span className={`status ${project.status.toLowerCase().replace(' ', '-')}`}>
+            {t(project.status)}
+          </span>
+        </div>
+        <p>{project.description[language]}</p>
+        <div className="project-tech">
+          {project.technologies.map(tech => (
+            <span key={tech} className="tech-tag">{tech}</span>
+          ))}
+        </div>
+        <div className="project-card-actions">
+          <a
+            href={getQuoteUrl(project.title)}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="quote-link"
+          >
+            {t('quoteSimilar')} →
+          </a>
+        </div>
+      </div>
+    </div>
+  );
+
   return (
     <section id="projects" className="projects">
       <div className="container">
+        <div className="featured-section">
+          <div className="projects-header featured-header">
+            <h2>{t('featuredTitle')}</h2>
+            <p>{t('featuredSubtitle')}</p>
+          </div>
+          <div className="featured-grid">
+            {featuredProjects.map(project => renderProjectCard(project, true))}
+          </div>
+        </div>
+
         <div className="projects-header">
           <h2>{t('projectsTitle')}</h2>
           <p>{t('projectsSubtitle')}</p>
@@ -457,42 +528,7 @@ const Projects = () => {
         </div>
 
         <div className="projects-grid">
-          {filteredProjects.map(project => (
-            <div key={project.id} className="project-card">
-              <div className="project-image">
-                <img src={project.image} alt={project.title} />
-                <div className="project-overlay">
-                  <div className="project-links">
-                    {project.liveUrl && project.liveUrl !== '#' ? (
-                      <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="btn btn-sm">
-                        {project.isRepoLink ? t('viewRepo') : t('viewApp')}
-                      </a>
-                    ) : (
-                      <span className="project-no-demo">{t('noLiveDemo')}</span>
-                    )}
-                  </div>
-                </div>
-              </div>
-
-              <div className="project-content">
-                <div className="project-header">
-                  <div className="project-title-section">
-                    <h3>{project.title}</h3>
-                    <span className="project-category">{t(project.category)}</span>
-                  </div>
-                  <span className={`status ${project.status.toLowerCase().replace(' ', '-')}`}>
-                    {t(project.status)}
-                  </span>
-                </div>
-                <p>{project.description[language]}</p>
-                <div className="project-tech">
-                  {project.technologies.map(tech => (
-                    <span key={tech} className="tech-tag">{tech}</span>
-                  ))}
-                </div>
-              </div>
-            </div>
-          ))}
+          {filteredProjects.map(project => renderProjectCard(project, false))}
         </div>
 
         <div className="projects-footer">
