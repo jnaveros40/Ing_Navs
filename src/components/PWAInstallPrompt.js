@@ -84,7 +84,7 @@ const PWAInstallPrompt = () => {
     <div className="pwa-install-prompt">
       <div className="pwa-prompt-content">
         <div className="pwa-prompt-icon">
-          <img src="/web/icon-192.png" alt="Juan Naveros Portafolio" />
+          <img src="/web/icon-192.png" alt="IngNavs" />
         </div>
         <div className="pwa-prompt-text">
           <h4>{t('installPortfolio')}</h4>

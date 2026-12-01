@@ -20,15 +20,18 @@ const Contact = () => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    // Aquí puedes implementar el envío del formulario
-    console.log('Formulario enviado:', formData);
-    alert(t('messageSent'));
+    const messageText = language === 'es'
+      ? `Hola IngNavs, me comunico desde su plataforma web.\n\n*Nombre:* ${formData.name}\n*Email:* ${formData.email}\n*Asunto:* ${formData.subject}\n*Mensaje:* ${formData.message}`
+      : `Hello IngNavs, I am reaching out from your website.\n\n*Name:* ${formData.name}\n*Email:* ${formData.email}\n*Subject:* ${formData.subject}\n*Message:* ${formData.message}`;
+
+    const whatsappUrl = `https://wa.me/573025091063?text=${encodeURIComponent(messageText)}`;
+    window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
     setFormData({ name: '', email: '', subject: '', message: '' });
   };
 
-  const whatsappMessage = language === 'es' 
-    ? 'Hola%20Juan,%20me%20interesa%20conocer%20más%20sobre%20tus%20servicios%20de%20desarrollo%20web'
-    : 'Hello%20Juan,%20I%20am%20interested%20in%20learning%20more%20about%20your%20web%20development%20services';
+  const whatsappMessage = language === 'es'
+    ? 'Hola%20IngNavs,%20me%20interesa%20cotizar%20un%20proyecto%20o%20conocer%20más%20sobre%20sus%20servicios'
+    : 'Hello%20IngNavs,%20I%20am%20interested%20in%20a%20project%20quote%20or%20learning%20more%20about%20your%20services';
 
   return (
     <section id="contact" className="contact">

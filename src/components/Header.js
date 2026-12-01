@@ -20,8 +20,8 @@ const Header = () => {
       
       <nav className="nav">
         <div className="nav-brand">
-          <img src="/web/icon-192.png" alt="Juan Naveros Logo" />
-          <h2>Ing Navs</h2>
+          <img src="/web/icon-192.png" alt="IngNavs Logo" />
+          <h2>IngNavs</h2>
         </div>
         
         <div className="nav-actions">
@@ -56,7 +56,7 @@ const Header = () => {
           <div className="profile-placeholder">
             <img 
               src="/web/icon-512.png" 
-              alt="Juan Naveros" 
+              alt="IngNavs" 
               style={{
                 width: '200px',
                 height: '200px',

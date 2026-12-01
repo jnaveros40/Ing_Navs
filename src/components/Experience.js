@@ -9,87 +9,89 @@ const Experience = () => {
     {
       id: 1,
       position: {
-        es: "Desarrollador Full Stack Senior, Experto en tecnologías modernas",
-        en: "Senior Full Stack Developer, Expert in modern technologies"
+        es: "Software Empresarial & Gestión Operativa",
+        en: "Enterprise Software & Operations Management"
       },
-      company: "Servicio Nacional de aprendizaje (SENA)",
-      period: "2025 - Presente",
+      company: {
+        es: "Plataformas Corporativas, ERP y Portales Web",
+        en: "Corporate Platforms, ERP & Web Portals"
+      },
+      period: "Web & Cloud",
       location: {
-        es: "Tolima, Colombia",
-        en: "Tolima, Colombia"
+        es: "Colombia & Latam",
+        en: "Colombia & Latam"
       },
       description: {
         es: [
-          "Lideré el desarrollo de aplicaciones web usando React y Node.js",
-          "Implementé arquitecturas escalables y optimicé el rendimiento en un 40%",
-          "Mentoricé a desarrolladores junior y establecí mejores prácticas de código"
+          "Diseño e implementación de sistemas administrativos a la medida para gremios, inmobiliarias, entidades y pymes",
+          "Arquitecturas escalables en la nube con paneles analíticos, control de roles y reportes en tiempo real",
+          "Digitalización de procesos internos, reservas, facturación y gestión documental"
         ],
         en: [
-          "Led the development of web applications using React and Node.js",
-          "Implemented scalable architectures and optimized performance by 40%",
-          "Mentored junior developers and established code best practices"
+          "Design and implementation of custom administrative systems for associations, real estate, institutions and SMEs",
+          "Scalable cloud architectures with analytical dashboards, role-based access and real-time reporting",
+          "Digitization of internal processes, bookings, billing and document management"
         ]
       },
-      technologies: ["React", "Node.js", "MongoDB", "AWS", "Docker", "Firebase", "Supabase"]
+      technologies: ["React", "Next.js", "TypeScript", "Node.js", "PostgreSQL", "Firebase", "Supabase"]
     },
     {
       id: 2,
       position: {
-        es: "Lider de procesos",
-        en: "Process Leader"
+        es: "Aplicaciones Web Progresivas (PWA) & E-Commerce",
+        en: "Progressive Web Apps (PWA) & E-Commerce"
       },
-      company: "Sitara",
-      period: "2024 - 2025",
+      company: {
+        es: "Comercio, Salud, Turismo y Bienestar",
+        en: "Commerce, Health, Tourism & Wellness"
+      },
+      period: "Mobile-First",
       location: {
-        es: "Santander, Colombia",
-        en: "Santander, Colombia"
+        es: "Multiplataforma",
+        en: "Cross-Platform"
       },
       description: {
         es: [
-          "Desarrollé y optimicé procesos industriales y de automatización",
-          "Coordiné equipos de trabajo",
-          "Lideré procesos de mejora continua para aumentar la eficiencia"
+          "Experiencias instalables tipo app con soporte offline, notificaciones y alto rendimiento",
+          "Tiendas digitales, catálogos interactivos, agendamiento de citas y pasarelas de pago",
+          "Interfaces modernas optimizadas para conversión, SEO y dispositivos móviles"
         ],
         en: [
-          "Developed and optimized industrial and automation processes",
-          "Coordinated work teams",
-          "Led continuous improvement processes to increase efficiency"
+          "Installable app-like experiences with offline support, notifications and high performance",
+          "Digital stores, interactive catalogs, appointment scheduling and payment gateways",
+          "Modern interfaces optimized for conversion, SEO and mobile devices"
         ]
       },
-      technologies: ["Siemens", "PLC", "SCADA", "Arduino"]
+      technologies: ["React", "Vite", "PWA", "Tailwind CSS", "Stripe", "Cloudinary", "Flutter"]
     },
     {
       id: 3,
       position: {
-        es: "Lider de mantenimiento",
-        en: "Maintenance Leader"
+        es: "Inteligencia Artificial, Simulación 3D & IoT",
+        en: "Artificial Intelligence, 3D Simulation & IoT"
       },
       company: {
-        es: "Embotelladora de bebidas",
-        en: "Beverage Bottling Company"
+        es: "Innovación, Educación y Automatización",
+        en: "Innovation, Education & Automation"
       },
-      period: "2020 - 2021",
+      period: "I+D+i",
       location: {
-        es: "Tolima, Colombia",
-        en: "Tolima, Colombia"
+        es: "Soluciones Especializadas",
+        en: "Specialized Solutions"
       },
       description: {
         es: [
-          "Participé en el desarrollo de MVP para aplicaciones web",
-          "Implementé sistemas de control automatizado y mantenimiento predictivo",
-          "Aprendí metodologías ágiles y mejores prácticas de desarrollo",
-          "Lideré equipos y mejoré la eficiencia operativa",
-          "Contribuí en todas las fases del ciclo de desarrollo de software"
+          "Asistentes conversacionales con IA, visión por computadora y automatización de extracción de datos",
+          "Entornos interactivos en WebGL, Unity 3D y Realidad Aumentada para formación y entrenamiento",
+          "Integración de software con hardware, microcontroladores y sistemas industriales"
         ],
         en: [
-          "Participated in MVP development for web applications",
-          "Implemented automated control systems and predictive maintenance",
-          "Learned agile methodologies and development best practices",
-          "Led teams and improved operational efficiency",
-          "Contributed to all phases of the software development lifecycle"
+          "AI conversational assistants, computer vision and automated data extraction",
+          "Interactive WebGL, Unity 3D and Augmented Reality environments for education and training",
+          "Software integration with hardware, microcontrollers and industrial systems"
         ]
       },
-      technologies: ["Siemens","Variadores de frecuencia", "PLC", "SCADA", "Arduino"]
+      technologies: ["Python", "OpenAI API", "Unity", "WebGL", "C#", "C++", "Arduino"]
     }
   ];
 

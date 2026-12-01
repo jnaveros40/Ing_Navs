@@ -9,37 +9,43 @@ const Education = () => {
     {
       id: 1,
       degree: {
-        es: "Ingeniería de Mantenimiento",
-        en: "Maintenance Engineering"
+        es: "Juan Naveros — Fundador & Lead Software Engineer",
+        en: "Juan Naveros — Founder & Lead Software Engineer"
       },
-      institution: "Universidad de San Gil",
+      institution: "IngNavs | Ingeniería de Mantenimiento — Universidad de San Gil",
       period: "2018 - 2022",
-      location: "Santander, Colombia",
+      location: "Colombia",
       description: {
-        es: "Especialización en desarrollo de software y arquitectura de sistemas",
-        en: "Specialization in software development and systems architecture"
+        es: "Dirección técnica y arquitectura de soluciones digitales, integrando desarrollo Full Stack, automatización y sistemas en tiempo real.",
+        en: "Technical direction and digital solutions architecture, integrating Full Stack development, automation and real-time systems."
       },
       achievements: {
-        es: ["Tesis sobre sistemas de adquisición, mantenimiento y control de datos en tiempo real", "Promedio: 4.6/5.0"],
-        en: ["Thesis on real-time data acquisition, maintenance and control systems", "GPA: 4.6/5.0"]
+        es: [
+          "Liderazgo técnico en más de 25 proyectos web, móviles y empresariales",
+          "Tesis meritoria en sistemas de adquisición y control de datos en tiempo real (4.6/5.0)"
+        ],
+        en: [
+          "Technical leadership across 25+ web, mobile and enterprise projects",
+          "Meritorious thesis on real-time data acquisition and control systems (4.6/5.0)"
+        ]
       }
     },
     {
       id: 2,
       degree: {
-        es: "Tecnólogo en Mantenimiento Industrial",
-        en: "Industrial Maintenance Technologist"
+        es: "Formación Base en Ingeniería & Tecnología",
+        en: "Engineering & Technology Foundation"
       },
       institution: "Universidad de Ibagué",
       period: "2016 - 2018",
-      location: "Ibagué, Colombia",
+      location: "Ibagué, Tolima, Colombia",
       description: {
-        es: "Fundamentos de programación y desarrollo web",
-        en: "Programming fundamentals and web development"
+        es: "Base sólida en ingeniería aplicada, automatización industrial y desarrollo de software orientado a procesos reales.",
+        en: "Strong foundation in applied engineering, industrial automation and process-oriented software development."
       },
       achievements: {
-        es: ["Proyecto final destacado", "Certificación en desarrollo web"],
-        en: ["Outstanding final project", "Web development certification"]
+        es: ["Proyecto final destacado", "Especialización continua en tecnologías web modernas"],
+        en: ["Outstanding final project", "Continuous specialization in modern web technologies"]
       }
     }
   ];

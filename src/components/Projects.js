@@ -1,166 +1,450 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { useLanguage } from '../contexts/LanguageContext';
 import './Projects.css';
 
 const Projects = () => {
   const { t, language } = useLanguage();
+  const [activeCategory, setActiveCategory] = useState('all');
+
+  const categories = [
+    { id: 'all', labelKey: 'allCategories' },
+    { id: 'enterprise', labelKey: 'catEnterprise' },
+    { id: 'healthSports', labelKey: 'catHealthSports' },
+    { id: 'commerceTourism', labelKey: 'catCommerceTourism' },
+    { id: 'edTechAI', labelKey: 'catEdTechAI' },
+    { id: 'fintechMobility', labelKey: 'catFintechMobility' },
+    { id: 'toolsIoT', labelKey: 'catToolsIoT' }
+  ];
 
   const projects = [
+    // 1. Software Empresarial y Gestión
     {
       id: 1,
       title: "InmoSofts",
       description: {
-        es: "Sistema de gestión inmobiliaria moderno desarrollado con React y Vite. Incluye administración de propiedades, dashboard analítico, gestión de usuarios. Diseño responsive con Material-UI y tema personalizado.",
-        en: "Modern real estate management system developed with React and Vite. Includes property administration, analytical dashboard, user management. Responsive design with Material-UI and custom theme."
+        es: "Sistema de gestión inmobiliaria moderno desarrollado con React y Vite. Incluye administración de propiedades, dashboard analítico, gestión de usuarios y diseño responsive con Material-UI.",
+        en: "Modern real estate management system developed with React and Vite. Includes property administration, analytical dashboard, user management, and responsive Material-UI design."
       },
       image: "/Projects/InmoSoft.jpg",
-      technologies: ["React", "TypeScript", "Vite", "Material-UI", "React Router", "Node.js", "PostgreSQL"],
+      technologies: ["React", "TypeScript", "Vite", "Material-UI", "Node.js", "PostgreSQL"],
       liveUrl: "https://inmosofts.vercel.app/",
-      githubUrl: "https://github.com/jnaveros40",
       status: "ready",
+      mainCategory: "enterprise",
       category: "webApplication"
     },
     {
       id: 2,
       title: "Grupo Ceiba Colombia",
       description: {
-        es: "Plataforma web institucional y e-commerce completa para Grupo Ceiba Colombia, organización BIC dedicada a la agricultura sostenible. Incluye tienda online con 20+ productos, sistema de carrito persistente, panel administrativo completo, chatbot inteligente con base de conocimientos, generador visual de contenido corporativo, y optimización SEO avanzada.",
-        en: "Complete institutional web platform and e-commerce for Grupo Ceiba Colombia, BIC organization dedicated to sustainable agriculture. Includes online store with 20+ products, persistent cart system, complete administrative panel, intelligent chatbot with knowledge base, visual corporate content generator, and advanced SEO optimization."
+        es: "Plataforma web institucional y e-commerce para Grupo Ceiba Colombia, organización BIC de agricultura sostenible. Incluye tienda online con carrito persistente, panel administrativo, chatbot inteligente y SEO avanzado.",
+        en: "Institutional web platform and e-commerce for Grupo Ceiba Colombia, a BIC sustainable agriculture organization. Includes online store with persistent cart, admin panel, smart chatbot, and advanced SEO."
       },
       image: "/Projects/Grupo_Ceiba.jpg",
-      technologies: ["React", "CSS3", "JavaScript","TypeScript", "Material-UI", "React Router", "Node.js", "PostgreSQL","Responsive Design"],
+      technologies: ["React", "TypeScript", "Material-UI", "Node.js", "PostgreSQL"],
       liveUrl: "https://grupoceibacolombia.com.co/",
-      githubUrl: "https://github.com/jnaveros40",
       status: "ready",
+      mainCategory: "enterprise",
       category: "corporateWebsite"
     },
     {
       id: 3,
-      title: "Scouting Goal",
-      description: {
-        es: "Plataforma de scouting deportivo para análisis y seguimiento de jugadores de fútbol con estadísticas avanzadas.",
-        en: "Sports scouting platform for analysis and tracking of soccer players with advanced statistics."
-      },
-      image: "/Projects/Scouting_Goal.jpg",
-      technologies: ["React", "Chart.js", "API REST", "Bootstrap", "Next.js", "TypeScript", "Tailwind CSS", "Node.js"],
-      liveUrl: "https://scoutingoal.vercel.app/",
-      githubUrl: "https://github.com/jnaveros40",
-      status: "ready",
-      category: "sportsAnalytics"
-    },
-    {
-      id: 4,
-      title: "Atomic Ed Vision",
-      description: {
-        es: "Plataforma educativa innovadora con contenido interactivo y herramientas de aprendizaje adaptativo.",
-        en: "Innovative educational platform with interactive content and adaptive learning tools."
-      },
-      image: "/Projects/Atomic_Ed_Vision.jpg",
-      technologies: ["React", "TypeScript", "Firebase","PWA", "HTML", "Tailwind CSS", "JavaScript"],
-      liveUrl: "https://atomic-ed-vision.vercel.app/",
-      githubUrl: "https://github.com/jnaveros40",
-      status: "ready",
-      category: "edTechPlatform"
-    },
-    {
-      id: 5,
-      title: "Learn AI",
-      description: {
-        es: "Plataforma de aprendizaje de inteligencia artificial con cursos interactivos y laboratorios prácticos.",
-        en: "Artificial intelligence learning platform with interactive courses and practical labs."
-      },
-      image: "/Projects/Learn_AI.jpg",
-      technologies: ["Next.js", "Python", "TensorFlow", "OpenAI API"],
-      liveUrl: "https://learn-ai-nu-seven.vercel.app/",
-      githubUrl: "https://github.com/jnaveros40",
-      status: "inDevelopment",
-      category: "aiEducation"
-    },
-    {
-      id: 6,
-      title: "JN Finanza Web",
-      description: {
-        es: "Aplicación web de gestión financiera personal con análisis de gastos, presupuestos y planificación financiera.",
-        en: "Personal financial management web application with expense analysis, budgets, and financial planning."
-      },
-      image: "/Projects/my_Finanzas_App.jpg",
-      technologies: ["React", "Node.js", "MongoDB", "Chart.js", "JavaScript", "React Icons", "CSS-in-JS", "Firebase Auth"],
-      liveUrl: "https://jn-finanza-web.vercel.app/",
-      githubUrl: "https://github.com/jnaveros40",
-      status: "ready",
-      category: "finTech"
-    },
-    {
-      id: 7,
-      title: "Esencia Viva",
-      description: {
-        es: "Aplicación web progresiva (PWA) moderna para la gestión integral de un spa. Permite a los clientes reservar citas y adquirir planes de servicios con calendario interactivo, mientras que los administradores gestionan el negocio con panel de control completo, estadísticas avanzadas, gestión de planes, calendario de disponibilidad y sistema de notificaciones automáticas.",
-        en: "Modern progressive web application (PWA) for comprehensive spa management. Allows clients to book appointments and purchase service plans with interactive calendar, while administrators manage the business with complete control panel, advanced statistics, plan management, availability calendar and automatic notification system."
-      },
-      image: "/Projects/Esencia_Viva.jpg",
-      technologies: ["React", "Stripe", "Node.js", "CSS3", "React", "Vite", "Firebase", "PWA", "FullCalendar", "React Router", "Firestore", "Firebase Auth", "Workbox", "ESLint"],
-      liveUrl: "https://esencia-viva.vercel.app/",
-      githubUrl: "https://github.com/jnaveros40",
-      status: "ready",
-      category: "spaManagement"
-    },
-    {
-      id: 8,
       title: "Lujo Real",
       description: {
-        es: "Plataforma de bienes raíces de lujo con búsqueda avanzada, tours virtuales y gestión de propiedades premium.",
-        en: "Luxury real estate platform with advanced search, virtual tours and premium property management."
+        es: "Plataforma de bienes raíces de lujo con búsqueda avanzada, gestión de propiedades premium, autenticación segura y optimización de medios en la nube.",
+        en: "Luxury real estate platform featuring advanced search, premium property management, secure authentication, and cloud media optimization."
       },
       image: "/Projects/LujoReal.jpg",
-      technologies: ["React", "Google Maps API", "Node.js", "PostgreSQL", "Firebase", "Firestore", "Firebase Auth", "Cloudinary", "Styled Components", "React Router", "PWA", "Service Worker", "React Icons", "Context API"],
-      liveUrl: "https://lujoreal.vercel.app/",
-      githubUrl: "https://github.com/jnaveros40",
+      technologies: ["React", "TypeScript", "Firebase", "Firestore", "Cloudinary", "PWA"],
+      liveUrl: "https://lujo-real-green.vercel.app",
       status: "inDevelopment",
+      mainCategory: "enterprise",
       category: "realEstate"
     },
     {
-      id: 9,
-      title: "SENA Bus",
+      id: 4,
+      title: "Usocoello",
       description: {
-        es: "Sistema de transporte inteligente para el SENA con seguimiento en tiempo real, rutas optimizadas y gestión de usuarios.",
-        en: "Intelligent transportation system for SENA with real-time tracking, optimized routes and user management."
+        es: "Plataforma integral para la gestión administrativa, control de predios y facturación de agua del distrito de adecuación de tierras Usocoello.",
+        en: "Comprehensive platform for administrative management, land parcel control, and water billing for the Usocoello land improvement district."
       },
-      image: "/Projects/sena_bus.jpg",
-      technologies: ["React", "Firebase", "Google Maps API", "Progressive Web App", "JavaScript", "Vite", "CSS3", "React Router", "Lucide React"],
-      liveUrl: "https://bus-sena.vercel.app/",
-      githubUrl: "https://github.com/jnaveros40",
+      image: null,
+      technologies: ["React", "TypeScript", "Vite", "Supabase", "React Query", "XLSX"],
+      liveUrl: "https://usocoello.vercel.app",
       status: "ready",
-      category: "transportSystem"
+      mainCategory: "enterprise",
+      category: "waterDistrict"
     },
     {
-      id: 10,
-      title: "Keki",
+      id: 5,
+      title: "RedTecnoparque",
       description: {
-        es: "Aplicación progresiva de turismo moderna que ofrece una experiencia completa para viajeros y exploradores. Incluye funcionalidades de búsqueda de destinos, planificación de viajes, gestión de reservas, galería de imágenes optimizada con Cloudinary, y autenticación segura. Diseño responsive y optimizada como PWA para acceso offline.",
-        en: "Modern progressive tourism application that offers a complete experience for travelers and explorers. Includes destination search functionality, trip planning, booking management, image gallery optimized with Cloudinary, and secure authentication. Responsive design and optimized as PWA for offline access."
+        es: "Sistema de dashboards, analítica y gestión de roles para Tecnoparque Tolima, con exportación de reportes PDF/Excel y visualización interactiva.",
+        en: "Role-based management and analytics dashboard system for Tecnoparque Tolima, featuring PDF/Excel report exports and interactive charts."
       },
-      image: "/Projects/keki.jpg",
-      technologies: ["TypeScript", "JavaScript", "HTML", "CSS", "Vite", "PWA", "Supabase", "Cloudinary"],
-      liveUrl: "#",
-      githubUrl: "https://github.com/jnaveros40",
-      status: "inDevelopment",
-      category: "tourismApp"
+      image: null,
+      technologies: ["React", "TypeScript", "Supabase", "Firebase", "Chart.js", "Tailwind CSS"],
+      liveUrl: "https://redtecnoparque.vercel.app",
+      status: "ready",
+      mainCategory: "enterprise",
+      category: "innovationPlatform"
+    },
+    {
+      id: 6,
+      title: "Previnnova",
+      description: {
+        es: "Plataforma web para la gestión integral de Seguridad y Salud en el Trabajo (SST), seguimiento normativo, reportes y comunicación automatizada.",
+        en: "Web platform for comprehensive Occupational Health and Safety (OHS) management, compliance tracking, reporting, and automated communication."
+      },
+      image: null,
+      technologies: ["React", "TypeScript", "Vite", "Supabase", "Firebase", "Tailwind CSS"],
+      liveUrl: "https://previnnova.vercel.app",
+      status: "ready",
+      mainCategory: "enterprise",
+      category: "sstPlatform"
+    },
+    {
+      id: 7,
+      title: "Asoempubli",
+      description: {
+        es: "Plataforma web integral para la Asociación de Empleados Públicos del Municipio de Ibagué, orientada a la gestión de servicios y beneficios de sus asociados.",
+        en: "Comprehensive web platform for the Public Employees Association of Ibagué, designed to manage member services and benefits."
+      },
+      image: null,
+      technologies: ["React", "TypeScript", "Vite", "Firebase", "Firestore", "React Router"],
+      liveUrl: "https://asoempubli.vercel.app",
+      status: "ready",
+      mainCategory: "enterprise",
+      category: "associationPlatform"
+    },
+    {
+      id: 8,
+      title: "Confirmar",
+      description: {
+        es: "Aplicación Web Progresiva (PWA) para gestión y confirmación de tareas y procesos con soporte offline completo y sincronización en la nube.",
+        en: "Progressive Web App (PWA) for task and workflow confirmation with full offline support and cloud synchronization."
+      },
+      image: null,
+      technologies: ["Next.js", "React", "TypeScript", "Firebase", "Serwist PWA", "Tailwind CSS"],
+      liveUrl: "https://appconfirmacion.vercel.app",
+      status: "ready",
+      mainCategory: "enterprise",
+      category: "taskManagement"
+    },
+    {
+      id: 9,
+      title: "Komerizo",
+      description: {
+        es: "Sistema de gestión comercial y punto de venta (POS) para administración de ventas, inventario, clientes, facturación PDF y analítica en tiempo real.",
+        en: "Commercial management and Point of Sale (POS) system for sales, inventory, customer management, PDF invoicing, and real-time analytics."
+      },
+      image: null,
+      technologies: ["Next.js", "React", "TypeScript", "Supabase", "Tailwind CSS", "jsPDF"],
+      liveUrl: "https://komerizo.vercel.app",
+      status: "ready",
+      mainCategory: "enterprise",
+      category: "posCommerce"
+    },
+
+    // 2. Salud, Bienestar y Deporte
+    {
+      id: 10,
+      title: "Esencia Viva",
+      description: {
+        es: "PWA moderna para la gestión integral de un spa: reserva de citas con calendario interactivo, planes de servicios, panel administrativo y notificaciones automáticas.",
+        en: "Modern PWA for comprehensive spa management: interactive appointment booking, service plans, admin dashboard, and automated notifications."
+      },
+      image: "/Projects/Esencia_Viva.jpg",
+      technologies: ["React", "Vite", "Firebase", "Stripe", "FullCalendar", "PWA"],
+      liveUrl: "https://esencia-viva.vercel.app/",
+      status: "ready",
+      mainCategory: "healthSports",
+      category: "spaManagement"
     },
     {
       id: 11,
-      title: "Chocolat",
+      title: "Scouting Goal",
       description: {
-        es: "Aplicación web progresiva (PWA) para catálogo de chocolates artesanales premium. Desarrollada con React, TypeScript y Vite. Incluye galería responsive, funcionalidad offline, instalación nativa, contacto WhatsApp integrado y diseño glassmorphism con temática chocolate.",
-        en: "Progressive Web App (PWA) for premium artisanal chocolate catalog. Developed with React, TypeScript and Vite. Includes responsive gallery, offline functionality, native installation, integrated WhatsApp contact and glassmorphism design with chocolate theme."
+        es: "Plataforma de scouting deportivo para análisis y seguimiento de jugadores de fútbol con estadísticas avanzadas y visualización de rendimiento.",
+        en: "Sports scouting platform for tracking and analyzing soccer players with advanced statistics and performance visualization."
       },
-      image: "/Projects/chocolat.png",
-      technologies: ["React", "TypeScript", "Vite", "PWA", "Service Worker", "CSS3", "Responsive Design"],
-      liveUrl: "https://chocolat-inky.vercel.app",
-      githubUrl: "https://github.com/jnaveros40/chocolat",
+      image: "/Projects/Scouting_Goal.jpg",
+      technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Chart.js", "Node.js"],
+      liveUrl: "https://scoutingoal.vercel.app/",
       status: "ready",
-      category: "PWA"
+      mainCategory: "healthSports",
+      category: "sportsAnalytics"
+    },
+    {
+      id: 12,
+      title: "MediHogar",
+      description: {
+        es: "Aplicación web progresiva orientada a servicios de salud y atención domiciliaria, con panel administrativo, control de usuarios y arquitectura escalable.",
+        en: "Progressive web application for home healthcare services, featuring an administrative dashboard, user management, and scalable architecture."
+      },
+      image: null,
+      technologies: ["React", "TypeScript", "Vite", "Supabase", "Firebase", "Tailwind CSS"],
+      liveUrl: "https://medihogar-sable.vercel.app",
+      status: "ready",
+      mainCategory: "healthSports",
+      category: "homeHealth"
+    },
+
+    // 3. Comercio, Turismo y Marcas
+    {
+      id: 13,
+      title: "Keki",
+      description: {
+        es: "Aplicación progresiva de turismo moderna para viajeros y exploradores: búsqueda de destinos, planificación de viajes, reservas y acceso offline.",
+        en: "Modern progressive tourism application for travelers and explorers: destination search, trip planning, bookings, and offline access."
+      },
+      image: "/Projects/keki.jpg",
+      technologies: ["TypeScript", "Vite", "PWA", "Supabase", "Cloudinary"],
+      liveUrl: "https://keki-app.vercel.app",
+      status: "inDevelopment",
+      mainCategory: "commerceTourism",
+      category: "tourismApp"
+    },
+    {
+      id: 14,
+      title: "Turismo Cajamarca",
+      description: {
+        es: "PWA y marketplace turístico multirol para descubrir experiencias en Cajamarca, conectando turistas, prestadores de servicios y administración.",
+        en: "Multi-role tourism PWA and marketplace to discover experiences in Cajamarca, connecting travelers, service providers, and platform admins."
+      },
+      image: null,
+      technologies: ["React", "TypeScript", "Vite", "Supabase", "Zustand", "Zod"],
+      liveUrl: "https://turismo-cajamarca.vercel.app",
+      status: "ready",
+      mainCategory: "commerceTourism",
+      category: "tourismApp"
+    },
+    {
+      id: 15,
+      title: "Arakaffeto",
+      description: {
+        es: "PWA interactiva de cultura cafetera que integra catálogo de productos artesanales, e-commerce, sistema de fidelización gamificado y minijuego.",
+        en: "Interactive coffee culture PWA combining an artisanal product catalog, e-commerce, gamified loyalty system, and mini-game."
+      },
+      image: null,
+      technologies: ["React", "TypeScript", "Vite", "Supabase", "Tailwind CSS", "PWA"],
+      liveUrl: "https://arakaffeto.vercel.app",
+      status: "ready",
+      mainCategory: "commerceTourism",
+      category: "gamifiedCoffee"
+    },
+    {
+      id: 16,
+      title: "Mis Colecciones App",
+      description: {
+        es: "PWA optimizada para la gestión, organización y control de inventario de figuras coleccionables y de acción con compresión de imágenes en cliente.",
+        en: "Optimized PWA for managing, organizing, and tracking inventories of collectible and action figures with client-side image compression."
+      },
+      image: null,
+      technologies: ["React", "TypeScript", "Vite", "Supabase", "PWA"],
+      liveUrl: "https://miscoleccionesapp.vercel.app",
+      status: "ready",
+      mainCategory: "commerceTourism",
+      category: "collectiblesApp"
+    },
+
+    // 4. Educación, IA y Simulación 3D
+    {
+      id: 17,
+      title: "Atomic Ed Vision",
+      description: {
+        es: "Plataforma educativa innovadora con contenido interactivo, herramientas de aprendizaje adaptativo y visualización científica.",
+        en: "Innovative educational platform featuring interactive content, adaptive learning tools, and scientific visualization."
+      },
+      image: "/Projects/Atomic_Ed_Vision.jpg",
+      technologies: ["React", "TypeScript", "Firebase", "PWA", "Tailwind CSS"],
+      liveUrl: "https://atomic-ed-vision.vercel.app/",
+      status: "ready",
+      mainCategory: "edTechAI",
+      category: "edTechPlatform"
+    },
+    {
+      id: 18,
+      title: "Learn AI",
+      description: {
+        es: "Plataforma de aprendizaje de inteligencia artificial con cursos interactivos, laboratorios prácticos y experimentación guiada.",
+        en: "Artificial intelligence learning platform with interactive courses, practical labs, and guided experimentation."
+      },
+      image: "/Projects/Learn_AI.jpg",
+      technologies: ["Next.js", "TypeScript", "Python", "TensorFlow", "OpenAI API"],
+      liveUrl: "https://learn-ai-nu-seven.vercel.app/",
+      status: "inDevelopment",
+      mainCategory: "edTechAI",
+      category: "aiEducation"
+    },
+    {
+      id: 19,
+      title: "Paz y Región Unibagué",
+      description: {
+        es: "Plataforma institucional para la gestión del programa Paz y Región de la Universidad de Ibagué, con accesos diferenciados y control de procesos.",
+        en: "Institutional management platform for the Paz y Región program at Universidad de Ibagué, with role-separated access and workflow tracking."
+      },
+      image: null,
+      technologies: ["React", "TypeScript", "Vite", "Supabase", "Playwright", "Vitest"],
+      liveUrl: "https://pazregionunibague-sepia.vercel.app",
+      status: "ready",
+      mainCategory: "edTechAI",
+      category: "academicPortal"
+    },
+    {
+      id: 20,
+      title: "Chatbot Mia",
+      description: {
+        es: "Plataforma web con asistente conversacional impulsado por Gemini AI para acompañamiento emocional 24/7, autocuidado y comunidad segura.",
+        en: "Web platform powered by a Gemini AI conversational assistant for 24/7 emotional support, self-care resources, and safe community spaces."
+      },
+      image: null,
+      technologies: ["Next.js", "React", "TypeScript", "Google Gemini API", "Tailwind CSS"],
+      liveUrl: "https://chatbotmia-rho.vercel.app",
+      status: "ready",
+      mainCategory: "edTechAI",
+      category: "aiWellness"
+    },
+    {
+      id: 21,
+      title: "FAC WebGL",
+      description: {
+        es: "Experiencia interactiva 3D ejecutada directamente en navegador mediante WebGL y Vite para visualización y entrenamiento técnico.",
+        en: "Interactive 3D experience running directly in the browser via WebGL and Vite for technical visualization and training."
+      },
+      image: null,
+      technologies: ["WebGL", "Vite", "JavaScript", "HTML5", "Unity WebGL"],
+      liveUrl: "https://fac-webgl.vercel.app",
+      status: "ready",
+      mainCategory: "edTechAI",
+      category: "webglSimulation"
+    },
+    {
+      id: 22,
+      title: "FAC Ensamble VR",
+      description: {
+        es: "Simulador de ensamblaje industrial y aeronáutico en Realidad Virtual desarrollado en Unity con XR Interaction Toolkit.",
+        en: "Industrial and aeronautical assembly simulator in Virtual Reality built with Unity and XR Interaction Toolkit."
+      },
+      image: null,
+      technologies: ["Unity", "C#", "XR Interaction Toolkit", "VR"],
+      liveUrl: "#",
+      status: "ready",
+      mainCategory: "edTechAI",
+      category: "vrSimulation"
+    },
+    {
+      id: 23,
+      title: "WasteV4 VR",
+      description: {
+        es: "Experiencia interactiva en Realidad Virtual enfocada en educación ambiental y clasificación de residuos con seguimiento de manos.",
+        en: "Virtual Reality interactive experience focused on environmental education and waste sorting with hand tracking."
+      },
+      image: null,
+      technologies: ["Unity", "C#", "XR Hands", "VR"],
+      liveUrl: "#",
+      status: "ready",
+      mainCategory: "edTechAI",
+      category: "vrSimulation"
+    },
+    {
+      id: 24,
+      title: "Atomic Ed Vision RA",
+      description: {
+        es: "Aplicación de Realidad Aumentada en Unity para enseñanza interactiva de modelos atómicos y estructuras químicas en 3D.",
+        en: "Augmented Reality Unity application for interactive teaching of 3D atomic models and chemical structures."
+      },
+      image: null,
+      technologies: ["Unity", "C#", "Augmented Reality", "3D"],
+      liveUrl: "#",
+      status: "ready",
+      mainCategory: "edTechAI",
+      category: "vrSimulation"
+    },
+    {
+      id: 25,
+      title: "LakIA",
+      description: {
+        es: "Software de reconocimiento y clasificación de imágenes desarrollado en Python con interfaz web y persistencia de predicciones.",
+        en: "Image recognition and classification software built in Python with web interface and prediction persistence."
+      },
+      image: null,
+      technologies: ["Python", "Computer Vision", "SQL", "HTML/CSS"],
+      liveUrl: "#",
+      status: "ready",
+      mainCategory: "edTechAI",
+      category: "imageRecognition"
+    },
+
+    // 5. FinTech y Movilidad
+    {
+      id: 26,
+      title: "JN Finanza Web",
+      description: {
+        es: "Aplicación web de gestión financiera personal con análisis de gastos, presupuestos, gráficos dinámicos y planificación financiera.",
+        en: "Personal financial management web application featuring expense analysis, budgets, dynamic charts, and financial planning."
+      },
+      image: "/Projects/my_Finanzas_App.jpg",
+      technologies: ["React", "Node.js", "MongoDB", "Chart.js", "Firebase Auth"],
+      liveUrl: "https://jn-finanza-web.vercel.app/",
+      status: "ready",
+      mainCategory: "fintechMobility",
+      category: "finTech"
+    },
+    {
+      id: 27,
+      title: "SENA Bus",
+      description: {
+        es: "Sistema de transporte inteligente para el SENA con seguimiento en tiempo real, rutas optimizadas y gestión de usuarios.",
+        en: "Intelligent transportation system for SENA with real-time tracking, optimized routes, and user management."
+      },
+      image: "/Projects/sena_bus.jpg",
+      technologies: ["React", "Firebase", "Google Maps API", "PWA", "Vite"],
+      liveUrl: "https://bus-sena.vercel.app/",
+      status: "ready",
+      mainCategory: "fintechMobility",
+      category: "transportSystem"
+    },
+
+    // 6. Herramientas, Automatización e IoT
+    {
+      id: 28,
+      title: "Generador QR",
+      description: {
+        es: "Herramienta web rápida y minimalista para generación y descarga instantánea de códigos QR personalizados.",
+        en: "Fast, minimalist web utility for instant generation and download of customized QR codes."
+      },
+      image: null,
+      technologies: ["React", "Vite", "QRCode", "CSS3"],
+      liveUrl: "https://generador-qr-plum.vercel.app",
+      status: "ready",
+      mainCategory: "toolsIoT",
+      category: "qrUtility"
+    },
+    {
+      id: 29,
+      title: "Control Gafas EIHFA",
+      description: {
+        es: "Aplicación multiplataforma en Flutter que controla mediante Bluetooth Low Energy (BLE) gafas de entrenamiento para pilotos con hardware ESP32.",
+        en: "Cross-platform Flutter app controlling pilot training glasses over Bluetooth Low Energy (BLE) with custom ESP32 firmware."
+      },
+      image: null,
+      technologies: ["Flutter", "Dart", "BLE", "ESP32", "C++ / Arduino"],
+      liveUrl: "https://github.com/jnaveros40/control_gafas_eihfa",
+      isRepoLink: true,
+      status: "ready",
+      mainCategory: "toolsIoT",
+      category: "iotHardware"
     }
   ];
+
+  const getCategoryCount = (categoryId) => {
+    if (categoryId === 'all') return projects.length;
+    return projects.filter(p => p.mainCategory === categoryId).length;
+  };
+
+  const filteredProjects = activeCategory === 'all'
+    ? projects
+    : projects.filter(project => project.mainCategory === activeCategory);
 
   return (
     <section id="projects" className="projects">
@@ -169,22 +453,48 @@ const Projects = () => {
           <h2>{t('projectsTitle')}</h2>
           <p>{t('projectsSubtitle')}</p>
         </div>
-        
+
+        <div className="projects-filters" role="tablist" aria-label={t('projectsTitle')}>
+          {categories.map(cat => (
+            <button
+              key={cat.id}
+              type="button"
+              role="tab"
+              aria-selected={activeCategory === cat.id}
+              className={`filter-btn ${activeCategory === cat.id ? 'active' : ''}`}
+              onClick={() => setActiveCategory(cat.id)}
+            >
+              <span>{t(cat.labelKey)}</span>
+              <span className="filter-count">{getCategoryCount(cat.id)}</span>
+            </button>
+          ))}
+        </div>
+
         <div className="projects-grid">
-          {projects.map(project => (
+          {filteredProjects.map(project => (
             <div key={project.id} className="project-card">
               <div className="project-image">
-                <img src={project.image} alt={project.title} />
+                {project.image ? (
+                  <img src={project.image} alt={project.title} />
+                ) : (
+                  <div className="project-placeholder">
+                    <span className="project-placeholder-badge">{t(project.category)}</span>
+                    <span className="project-placeholder-title">{project.title}</span>
+                  </div>
+                )}
                 <div className="project-overlay">
                   <div className="project-links">
-                    <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="btn btn-sm">
-                      {t('viewApp')}
-                    </a>
-                    
+                    {project.liveUrl && project.liveUrl !== '#' ? (
+                      <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="btn btn-sm">
+                        {project.isRepoLink ? t('viewRepo') : t('viewApp')}
+                      </a>
+                    ) : (
+                      <span className="project-no-demo">{t('noLiveDemo')}</span>
+                    )}
                   </div>
                 </div>
               </div>
-              
+
               <div className="project-content">
                 <div className="project-header">
                   <div className="project-title-section">
@@ -205,9 +515,8 @@ const Projects = () => {
             </div>
           ))}
         </div>
-        
+
         <div className="projects-footer">
-          
           <a href="https://github.com/jnaveros40" target="_blank" rel="noopener noreferrer" className="btn btn-primary">
             {t('moreProjects')}
           </a>

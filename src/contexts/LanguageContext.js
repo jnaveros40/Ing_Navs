@@ -13,85 +13,96 @@ export const useLanguage = () => {
 const translations = {
   es: {
     // Header
-    about: "Sobre mí",
-    skills: "Habilidades",
+    about: "Nosotros",
+    skills: "Tecnologías",
     projects: "Proyectos",
-    experience: "Experiencia",
+    experience: "Soluciones",
     contact: "Contacto",
     
     // Hero section
-    heroTitle: "Hola, soy Juan Naveros",
-    heroSubtitle: "Ingeniero de Software & Desarrollador Full Stack",
-    heroDescription: "Desarrollo soluciones web modernas y escalables utilizando las últimas tecnologías. Apasionado por crear experiencias de usuario excepcionales.",
+    heroTitle: "IngNavs — Ingeniería de Software",
+    heroSubtitle: "Soluciones Web, PWA, IA & Sistemas Empresariales",
+    heroDescription: "Diseñamos y construimos plataformas digitales modernas, escalables y a la medida para empresas, instituciones y emprendimientos.",
     viewProjects: "Ver Proyectos",
-    contactMe: "Contáctame",
+    contactMe: "Cotizar Proyecto",
     
     // About section
-    aboutTitle: "Sobre mí",
-    aboutLead: "Soy un Ingeniero de Software apasionado por crear soluciones digitales innovadoras y eficientes.",
-    aboutParagraph1: "Con más de 3 años de experiencia en el desarrollo web, me especializo en tecnologías modernas como React, Node.js y Python. Me encanta resolver problemas complejos y transformar ideas en productos digitales que impacten positivamente en la vida de las personas.",
-    aboutParagraph2: "Cuando no estoy programando, me gusta mantenerme actualizado con las últimas tendencias tecnológicas, contribuir a proyectos open source y compartir conocimiento con la comunidad de desarrolladores.",
+    aboutTitle: "Sobre IngNavs",
+    aboutLead: "Somos un estudio de desarrollo de software enfocado en transformar ideas y procesos en productos digitales de alto impacto.",
+    aboutParagraph1: "Con más de 4 años de experiencia en ingeniería y desarrollo Full Stack, creamos sistemas empresariales, aplicaciones web progresivas (PWA), plataformas de comercio electrónico, soluciones con inteligencia artificial y simuladores 3D.",
+    aboutParagraph2: "Cada proyecto combina arquitectura escalable, diseño centrado en el usuario y tecnologías modernas como React, Next.js, TypeScript, Node.js, Python y servicios cloud para garantizar resultados reales.",
     yearsExperience: "Años de experiencia",
-    projectsCompleted: "Proyectos completados",
-    technologiesMastered: "Tecnologías dominadas",
+    projectsCompleted: "Proyectos entregados",
+    technologiesMastered: "Tecnologías en producción",
     
     // Skills section
-    skillsTitle: "Habilidades Técnicas",
-    skillsSubtitle: "Tecnologías y herramientas que domino",
+    skillsTitle: "Stack Tecnológico",
+    skillsSubtitle: "Tecnologías y herramientas con las que construimos",
     frontend: "Frontend",
     backend: "Backend",
     databases: "Bases de Datos",
     toolsDevops: "Tools & DevOps",
     auth: "Auth",
-    experienceCard: "Experiencia",
-    experienceText: "3+ años desarrollando aplicaciones web",
-    technologiesCard: "Tecnologías",
-    technologiesText: "15+ tecnologías dominadas",
+    experienceCard: "Trayectoria",
+    experienceText: "4+ años creando software a la medida",
+    technologiesCard: "Stack Moderno",
+    technologiesText: "20+ tecnologías en producción",
     specializationCard: "Especialización",
-    specializationText: "Full Stack & PWA Development",
+    specializationText: "Full Stack, PWA, IA & Sistemas Cloud",
     
     // Contact section
-    contactTitle: "Contáctame",
-    contactSubtitle: "¿Tienes un proyecto en mente? ¡Hablemos!",
+    contactTitle: "Contáctanos",
+    contactSubtitle: "¿Tienes un proyecto en mente? ¡Construyámoslo juntos!",
     contactInfo: "Información de Contacto",
     emailLabel: "Email",
     whatsappLabel: "WhatsApp",
     locationLabel: "Ubicación",
     locationText: "Colombia",
-    followMe: "Sígueme en",
+    followMe: "Síguenos en",
     nameLabel: "Nombre",
     emailFieldLabel: "Email",
     subjectLabel: "Asunto",
     messageLabel: "Mensaje",
-    sendMessage: "Enviar Mensaje",
-    messageSent: "¡Mensaje enviado! Te contactaré pronto.",
+    sendMessage: "Enviar por WhatsApp",
+    messageSent: "Abriendo WhatsApp con tu mensaje...",
     
-    // Experience section
-    experienceTitle: "Experiencia Laboral",
-    experienceSubtitle: "Mi trayectoria profesional en el desarrollo de software",
+    // Experience section (Soluciones & Sectores)
+    experienceTitle: "Nuestras Soluciones",
+    experienceSubtitle: "Áreas de especialidad y arquitectura de software en IngNavs",
     
-    // Education section
-    educationTitle: "Educación & Certificaciones",
-    educationSubtitle: "Mi formación académica y certificaciones profesionales",
-    formalEducation: "Educación Formal",
+    // Education section (Liderazgo & Respaldo Técnico)
+    educationTitle: "Liderazgo & Respaldo Técnico",
+    educationSubtitle: "Dirección de ingeniería y certificaciones que respaldan cada entrega",
+    formalEducation: "Dirección Técnica",
     certifications: "Certificaciones",
     
     // PWA Install Prompt
-    installPortfolio: "Instalar Portafolio",
-    installDescription: "Instala el portafolio de Juan Naveros para acceso rápido y uso offline",
+    installPortfolio: "Instalar IngNavs",
+    installDescription: "Instala la app de IngNavs para acceso rápido y uso offline",
     install: "Instalar",
     
     // Projects section
-    projectsTitle: "Portafolio de Proyectos",
-    projectsSubtitle: "Proyectos reales desarrollados con tecnologías modernas y mejores prácticas",
+    projectsTitle: "Portafolio de Soluciones",
+    projectsSubtitle: "Plataformas reales desarrolladas por IngNavs con tecnologías modernas y mejores prácticas",
     viewApp: "Ver aplicativo",
-    moreProjects: "Descubre más sobre mis proyectos y habilidades en mi perfil de GitHub",
+    viewRepo: "Ver repositorio",
+    noLiveDemo: "Software / Hardware Especializado",
+    moreProjects: "Explora más proyectos y código en nuestro GitHub",
     
     // Status
     ready: "Listo",
     inDevelopment: "En desarrollo",
+
+    // Filter Categories
+    allCategories: "Todos",
+    catEnterprise: "Software Empresarial",
+    catHealthSports: "Salud y Deporte",
+    catCommerceTourism: "Comercio y Turismo",
+    catEdTechAI: "Educación, IA y 3D",
+    catFintechMobility: "FinTech y Movilidad",
+    catToolsIoT: "Herramientas e IoT",
     
-    // Categories
+    // Project Subcategories
     webApplication: "Aplicación Web",
     corporateWebsite: "Sitio Web Corporativo",
     sportsAnalytics: "Análisis Deportivo",
@@ -101,89 +112,117 @@ const translations = {
     spaManagement: "Gestión de Spa",
     realEstate: "Bienes Raíces",
     transportSystem: "Sistema de Transporte",
-    tourismApp: "App de Turismo"
+    tourismApp: "App de Turismo",
+    waterDistrict: "Gestión & Facturación",
+    innovationPlatform: "Analítica & Roles",
+    sstPlatform: "Gestión SST",
+    associationPlatform: "Portal Gremial",
+    taskManagement: "PWA Productividad",
+    posCommerce: "POS & Gestión Comercial",
+    homeHealth: "Salud & Gestión",
+    gamifiedCoffee: "E-Commerce & Gamificación",
+    collectiblesApp: "PWA Coleccionables",
+    academicPortal: "Portal Institucional",
+    aiWellness: "Chatbot IA",
+    vrSimulation: "Realidad Virtual / 3D",
+    webglSimulation: "Simulación WebGL",
+    imageRecognition: "Visión por Computadora",
+    qrUtility: "Utilidad Web",
+    iotHardware: "Flutter + BLE / IoT",
+    dataAutomation: "Automatización & Datos"
   },
   en: {
     // Header
-    about: "About",
-    skills: "Skills",
+    about: "About Us",
+    skills: "Tech Stack",
     projects: "Projects",
-    experience: "Experience",
+    experience: "Solutions",
     contact: "Contact",
     
     // Hero section
-    heroTitle: "Hello, I'm Juan Naveros",
-    heroSubtitle: "Software Engineer & Full Stack Developer",
-    heroDescription: "I develop modern and scalable web solutions using the latest technologies. Passionate about creating exceptional user experiences.",
+    heroTitle: "IngNavs — Software Engineering",
+    heroSubtitle: "Web Apps, PWA, AI & Enterprise Systems",
+    heroDescription: "We design and build modern, scalable, custom digital platforms for businesses, institutions, and startups.",
     viewProjects: "View Projects",
-    contactMe: "Contact Me",
+    contactMe: "Request a Quote",
     
     // About section
-    aboutTitle: "About Me",
-    aboutLead: "I am a Software Engineer passionate about creating innovative and efficient digital solutions.",
-    aboutParagraph1: "With over 3 years of experience in web development, I specialize in modern technologies like React, Node.js and Python. I love solving complex problems and transforming ideas into digital products that positively impact people's lives.",
-    aboutParagraph2: "When I'm not coding, I enjoy staying updated with the latest tech trends, contributing to open source projects and sharing knowledge with the developer community.",
+    aboutTitle: "About IngNavs",
+    aboutLead: "We are a software development studio focused on transforming ideas and workflows into high-impact digital products.",
+    aboutParagraph1: "With over 4 years of experience in engineering and Full Stack development, we build enterprise systems, Progressive Web Apps (PWA), e-commerce platforms, AI-powered solutions, and 3D simulators.",
+    aboutParagraph2: "Every project combines scalable architecture, user-centered design, and modern technologies such as React, Next.js, TypeScript, Node.js, Python, and cloud services to deliver measurable results.",
     yearsExperience: "Years of experience",
-    projectsCompleted: "Projects completed",
-    technologiesMastered: "Technologies mastered",
+    projectsCompleted: "Delivered projects",
+    technologiesMastered: "Technologies in production",
     
     // Skills section
-    skillsTitle: "Technical Skills",
-    skillsSubtitle: "Technologies and tools I master",
+    skillsTitle: "Tech Stack",
+    skillsSubtitle: "Technologies and tools we build with",
     frontend: "Frontend",
     backend: "Backend",
     databases: "Databases",
     toolsDevops: "Tools & DevOps",
     auth: "Auth",
-    experienceCard: "Experience",
-    experienceText: "3+ years developing web applications",
-    technologiesCard: "Technologies",
-    technologiesText: "15+ technologies mastered",
+    experienceCard: "Track Record",
+    experienceText: "4+ years building custom software",
+    technologiesCard: "Modern Stack",
+    technologiesText: "20+ technologies in production",
     specializationCard: "Specialization",
-    specializationText: "Full Stack & PWA Development",
+    specializationText: "Full Stack, PWA, AI & Cloud Systems",
     
     // Contact section
-    contactTitle: "Contact Me",
-    contactSubtitle: "Do you have a project in mind? Let's talk!",
+    contactTitle: "Contact Us",
+    contactSubtitle: "Have a project in mind? Let's build it together!",
     contactInfo: "Contact Information",
     emailLabel: "Email",
     whatsappLabel: "WhatsApp",
     locationLabel: "Location",
     locationText: "Colombia",
-    followMe: "Follow me on",
+    followMe: "Follow us on",
     nameLabel: "Name",
     emailFieldLabel: "Email",
     subjectLabel: "Subject",
     messageLabel: "Message",
-    sendMessage: "Send Message",
-    messageSent: "Message sent! I'll contact you soon.",
+    sendMessage: "Send via WhatsApp",
+    messageSent: "Opening WhatsApp with your message...",
     
     // Experience section
-    experienceTitle: "Work Experience",
-    experienceSubtitle: "My professional journey in software development",
+    experienceTitle: "Our Solutions",
+    experienceSubtitle: "Core areas of expertise and software architecture at IngNavs",
     
     // Education section
-    educationTitle: "Education & Certifications",
-    educationSubtitle: "My academic background and professional certifications",
-    formalEducation: "Formal Education",
+    educationTitle: "Leadership & Technical Backing",
+    educationSubtitle: "Engineering leadership and certifications behind every delivery",
+    formalEducation: "Technical Leadership",
     certifications: "Certifications",
     
     // PWA Install Prompt
-    installPortfolio: "Install Portfolio",
-    installDescription: "Install Juan Naveros' portfolio for quick access and offline use",
+    installPortfolio: "Install IngNavs",
+    installDescription: "Install the IngNavs app for quick access and offline use",
     install: "Install",
     
     // Projects section
-    projectsTitle: "Project Portfolio",
-    projectsSubtitle: "Real projects developed with modern technologies and best practices",
+    projectsTitle: "Solutions Portfolio",
+    projectsSubtitle: "Real-world platforms built by IngNavs with modern technologies and best practices",
     viewApp: "View App",
-    moreProjects: "Discover more about my projects and skills on my GitHub profile",
+    viewRepo: "View Repo",
+    noLiveDemo: "Specialized Software / Hardware",
+    moreProjects: "Explore more projects and code on our GitHub",
     
     // Status
     ready: "Ready",
     inDevelopment: "In Development",
+
+    // Filter Categories
+    allCategories: "All",
+    catEnterprise: "Enterprise Software",
+    catHealthSports: "Health & Sports",
+    catCommerceTourism: "Commerce & Tourism",
+    catEdTechAI: "EdTech, AI & 3D",
+    catFintechMobility: "FinTech & Mobility",
+    catToolsIoT: "Tools & IoT",
     
-    // Categories
+    // Project Subcategories
     webApplication: "Web Application",
     corporateWebsite: "Corporate Website",
     sportsAnalytics: "Sports Analytics",
@@ -193,7 +232,24 @@ const translations = {
     spaManagement: "Spa Management",
     realEstate: "Real Estate",
     transportSystem: "Transport System",
-    tourismApp: "Tourism App"
+    tourismApp: "Tourism App",
+    waterDistrict: "Management & Billing",
+    innovationPlatform: "Analytics & Roles",
+    sstPlatform: "OHS Management",
+    associationPlatform: "Association Portal",
+    taskManagement: "Productivity PWA",
+    posCommerce: "POS & Retail Management",
+    homeHealth: "Health & Management",
+    gamifiedCoffee: "E-Commerce & Gamification",
+    collectiblesApp: "Collectibles PWA",
+    academicPortal: "Institutional Portal",
+    aiWellness: "AI Chatbot",
+    vrSimulation: "Virtual Reality / 3D",
+    webglSimulation: "WebGL Simulation",
+    imageRecognition: "Computer Vision",
+    qrUtility: "Web Utility",
+    iotHardware: "Flutter + BLE / IoT",
+    dataAutomation: "Automation & Data"
   }
 };
 
