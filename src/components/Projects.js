@@ -47,27 +47,13 @@ const Projects = () => {
       category: "corporateWebsite"
     },
     {
-      id: 3,
-      title: "Lujo Real",
-      description: {
-        es: "Plataforma de bienes raíces de lujo con búsqueda avanzada, gestión de propiedades premium, autenticación segura y optimización de medios en la nube.",
-        en: "Luxury real estate platform featuring advanced search, premium property management, secure authentication, and cloud media optimization."
-      },
-      image: "/Projects/LujoReal.jpg",
-      technologies: ["React", "TypeScript", "Firebase", "Firestore", "Cloudinary", "PWA"],
-      liveUrl: "https://lujo-real-green.vercel.app",
-      status: "inDevelopment",
-      mainCategory: "enterprise",
-      category: "realEstate"
-    },
-    {
       id: 4,
       title: "Usocoello",
       description: {
         es: "Plataforma integral para la gestión administrativa, control de predios y facturación de agua del distrito de adecuación de tierras Usocoello.",
         en: "Comprehensive platform for administrative management, land parcel control, and water billing for the Usocoello land improvement district."
       },
-      image: null,
+      image: "/Projects/Usocoello.png",
       technologies: ["React", "TypeScript", "Vite", "Supabase", "React Query", "XLSX"],
       liveUrl: "https://usocoello.vercel.app",
       status: "ready",
@@ -81,7 +67,7 @@ const Projects = () => {
         es: "Sistema de dashboards, analítica y gestión de roles para Tecnoparque Tolima, con exportación de reportes PDF/Excel y visualización interactiva.",
         en: "Role-based management and analytics dashboard system for Tecnoparque Tolima, featuring PDF/Excel report exports and interactive charts."
       },
-      image: null,
+      image: "/Projects/RedTecnoparque.png",
       technologies: ["React", "TypeScript", "Supabase", "Firebase", "Chart.js", "Tailwind CSS"],
       liveUrl: "https://redtecnoparque.vercel.app",
       status: "ready",
@@ -95,40 +81,12 @@ const Projects = () => {
         es: "Plataforma web para la gestión integral de Seguridad y Salud en el Trabajo (SST), seguimiento normativo, reportes y comunicación automatizada.",
         en: "Web platform for comprehensive Occupational Health and Safety (OHS) management, compliance tracking, reporting, and automated communication."
       },
-      image: null,
+      image: "/Projects/Previnnova.png",
       technologies: ["React", "TypeScript", "Vite", "Supabase", "Firebase", "Tailwind CSS"],
       liveUrl: "https://previnnova.vercel.app",
       status: "ready",
       mainCategory: "enterprise",
       category: "sstPlatform"
-    },
-    {
-      id: 7,
-      title: "Asoempubli",
-      description: {
-        es: "Plataforma web integral para la Asociación de Empleados Públicos del Municipio de Ibagué, orientada a la gestión de servicios y beneficios de sus asociados.",
-        en: "Comprehensive web platform for the Public Employees Association of Ibagué, designed to manage member services and benefits."
-      },
-      image: null,
-      technologies: ["React", "TypeScript", "Vite", "Firebase", "Firestore", "React Router"],
-      liveUrl: "https://asoempubli.vercel.app",
-      status: "ready",
-      mainCategory: "enterprise",
-      category: "associationPlatform"
-    },
-    {
-      id: 8,
-      title: "Confirmar",
-      description: {
-        es: "Aplicación Web Progresiva (PWA) para gestión y confirmación de tareas y procesos con soporte offline completo y sincronización en la nube.",
-        en: "Progressive Web App (PWA) for task and workflow confirmation with full offline support and cloud synchronization."
-      },
-      image: null,
-      technologies: ["Next.js", "React", "TypeScript", "Firebase", "Serwist PWA", "Tailwind CSS"],
-      liveUrl: "https://appconfirmacion.vercel.app",
-      status: "ready",
-      mainCategory: "enterprise",
-      category: "taskManagement"
     },
     {
       id: 9,
@@ -137,7 +95,7 @@ const Projects = () => {
         es: "Sistema de gestión comercial y punto de venta (POS) para administración de ventas, inventario, clientes, facturación PDF y analítica en tiempo real.",
         en: "Commercial management and Point of Sale (POS) system for sales, inventory, customer management, PDF invoicing, and real-time analytics."
       },
-      image: null,
+      image: "/Projects/Komerizo.png",
       technologies: ["Next.js", "React", "TypeScript", "Supabase", "Tailwind CSS", "jsPDF"],
       liveUrl: "https://komerizo.vercel.app",
       status: "ready",
@@ -181,7 +139,7 @@ const Projects = () => {
         es: "Aplicación web progresiva orientada a servicios de salud y atención domiciliaria, con panel administrativo, control de usuarios y arquitectura escalable.",
         en: "Progressive web application for home healthcare services, featuring an administrative dashboard, user management, and scalable architecture."
       },
-      image: null,
+      image: "/Projects/MediHogar.png",
       technologies: ["React", "TypeScript", "Vite", "Supabase", "Firebase", "Tailwind CSS"],
       liveUrl: "https://medihogar-sable.vercel.app",
       status: "ready",
@@ -190,6 +148,34 @@ const Projects = () => {
     },
 
     // 3. Comercio, Turismo y Marcas
+    {
+      id: 3,
+      title: "Lujo Real",
+      description: {
+        es: "Plataforma comercial de bienes raíces de lujo con búsqueda avanzada, catálogo de propiedades premium, autenticación segura y optimización de medios en la nube.",
+        en: "Luxury real estate commerce platform featuring advanced search, premium property catalog, secure authentication, and cloud media optimization."
+      },
+      image: "/Projects/LujoReal.jpg",
+      technologies: ["React", "TypeScript", "Firebase", "Firestore", "Cloudinary", "PWA"],
+      liveUrl: "https://lujo-real-green.vercel.app",
+      status: "inDevelopment",
+      mainCategory: "commerceTourism",
+      category: "realEstate"
+    },
+    {
+      id: 7,
+      title: "Asoempubli",
+      description: {
+        es: "Plataforma web para la Asociación de Empleados Públicos del Municipio de Ibagué, orientada a la gestión comercial de servicios, convenios y beneficios de sus asociados.",
+        en: "Web platform for the Public Employees Association of Ibagué, designed to manage member services, partner agreements, and benefits."
+      },
+      image: "/Projects/Asoempubli.png",
+      technologies: ["React", "TypeScript", "Vite", "Firebase", "Firestore", "React Router"],
+      liveUrl: "https://asoempubli.vercel.app",
+      status: "ready",
+      mainCategory: "commerceTourism",
+      category: "associationPlatform"
+    },
     {
       id: 13,
       title: "Keki",
@@ -211,7 +197,7 @@ const Projects = () => {
         es: "PWA y marketplace turístico multirol para descubrir experiencias en Cajamarca, conectando turistas, prestadores de servicios y administración.",
         en: "Multi-role tourism PWA and marketplace to discover experiences in Cajamarca, connecting travelers, service providers, and platform admins."
       },
-      image: null,
+      image: "/Projects/Turismo_Cajamarca.png",
       technologies: ["React", "TypeScript", "Vite", "Supabase", "Zustand", "Zod"],
       liveUrl: "https://turismo-cajamarca.vercel.app",
       status: "ready",
@@ -225,7 +211,7 @@ const Projects = () => {
         es: "PWA interactiva de cultura cafetera que integra catálogo de productos artesanales, e-commerce, sistema de fidelización gamificado y minijuego.",
         en: "Interactive coffee culture PWA combining an artisanal product catalog, e-commerce, gamified loyalty system, and mini-game."
       },
-      image: null,
+      image: "/Projects/Arakaffeto.png",
       technologies: ["React", "TypeScript", "Vite", "Supabase", "Tailwind CSS", "PWA"],
       liveUrl: "https://arakaffeto.vercel.app",
       status: "ready",
@@ -239,7 +225,7 @@ const Projects = () => {
         es: "PWA optimizada para la gestión, organización y control de inventario de figuras coleccionables y de acción con compresión de imágenes en cliente.",
         en: "Optimized PWA for managing, organizing, and tracking inventories of collectible and action figures with client-side image compression."
       },
-      image: null,
+      image: "/Projects/Mis_Colecciones.png",
       technologies: ["React", "TypeScript", "Vite", "Supabase", "PWA"],
       liveUrl: "https://miscoleccionesapp.vercel.app",
       status: "ready",
@@ -252,11 +238,11 @@ const Projects = () => {
       id: 17,
       title: "Atomic Ed Vision",
       description: {
-        es: "Plataforma educativa innovadora con contenido interactivo, herramientas de aprendizaje adaptativo y visualización científica.",
-        en: "Innovative educational platform featuring interactive content, adaptive learning tools, and scientific visualization."
+        es: "Ecosistema educativo que combina una plataforma web PWA de aprendizaje adaptativo con un módulo de Realidad Aumentada en Unity 3D para explorar modelos atómicos y estructuras químicas.",
+        en: "Educational ecosystem combining an adaptive learning web PWA with a Unity 3D Augmented Reality module to explore atomic models and chemical structures."
       },
       image: "/Projects/Atomic_Ed_Vision.jpg",
-      technologies: ["React", "TypeScript", "Firebase", "PWA", "Tailwind CSS"],
+      technologies: ["React", "TypeScript", "Firebase", "PWA", "Unity", "C#", "Augmented Reality"],
       liveUrl: "https://atomic-ed-vision.vercel.app/",
       status: "ready",
       mainCategory: "edTechAI",
@@ -283,7 +269,7 @@ const Projects = () => {
         es: "Plataforma institucional para la gestión del programa Paz y Región de la Universidad de Ibagué, con accesos diferenciados y control de procesos.",
         en: "Institutional management platform for the Paz y Región program at Universidad de Ibagué, with role-separated access and workflow tracking."
       },
-      image: null,
+      image: "/Projects/Paz_y_Region.png",
       technologies: ["React", "TypeScript", "Vite", "Supabase", "Playwright", "Vitest"],
       liveUrl: "https://pazregionunibague-sepia.vercel.app",
       status: "ready",
@@ -297,7 +283,7 @@ const Projects = () => {
         es: "Plataforma web con asistente conversacional impulsado por Gemini AI para acompañamiento emocional 24/7, autocuidado y comunidad segura.",
         en: "Web platform powered by a Gemini AI conversational assistant for 24/7 emotional support, self-care resources, and safe community spaces."
       },
-      image: null,
+      image: "/Projects/Chatbot_Mia.png",
       technologies: ["Next.js", "React", "TypeScript", "Google Gemini API", "Tailwind CSS"],
       liveUrl: "https://chatbotmia-rho.vercel.app",
       status: "ready",
@@ -311,7 +297,7 @@ const Projects = () => {
         es: "Experiencia interactiva 3D ejecutada directamente en navegador mediante WebGL y Vite para visualización y entrenamiento técnico.",
         en: "Interactive 3D experience running directly in the browser via WebGL and Vite for technical visualization and training."
       },
-      image: null,
+      image: "/Projects/FAC_WebGL.png",
       technologies: ["WebGL", "Vite", "JavaScript", "HTML5", "Unity WebGL"],
       liveUrl: "https://fac-webgl.vercel.app",
       status: "ready",
@@ -325,7 +311,7 @@ const Projects = () => {
         es: "Simulador de ensamblaje industrial y aeronáutico en Realidad Virtual desarrollado en Unity con XR Interaction Toolkit.",
         en: "Industrial and aeronautical assembly simulator in Virtual Reality built with Unity and XR Interaction Toolkit."
       },
-      image: null,
+      image: "/Projects/FAC_Ensamble_VR.png",
       technologies: ["Unity", "C#", "XR Interaction Toolkit", "VR"],
       liveUrl: "#",
       status: "ready",
@@ -339,22 +325,8 @@ const Projects = () => {
         es: "Experiencia interactiva en Realidad Virtual enfocada en educación ambiental y clasificación de residuos con seguimiento de manos.",
         en: "Virtual Reality interactive experience focused on environmental education and waste sorting with hand tracking."
       },
-      image: null,
+      image: "/Projects/WasteV4_VR.png",
       technologies: ["Unity", "C#", "XR Hands", "VR"],
-      liveUrl: "#",
-      status: "ready",
-      mainCategory: "edTechAI",
-      category: "vrSimulation"
-    },
-    {
-      id: 24,
-      title: "Atomic Ed Vision RA",
-      description: {
-        es: "Aplicación de Realidad Aumentada en Unity para enseñanza interactiva de modelos atómicos y estructuras químicas en 3D.",
-        en: "Augmented Reality Unity application for interactive teaching of 3D atomic models and chemical structures."
-      },
-      image: null,
-      technologies: ["Unity", "C#", "Augmented Reality", "3D"],
       liveUrl: "#",
       status: "ready",
       mainCategory: "edTechAI",
@@ -367,7 +339,7 @@ const Projects = () => {
         es: "Software de reconocimiento y clasificación de imágenes desarrollado en Python con interfaz web y persistencia de predicciones.",
         en: "Image recognition and classification software built in Python with web interface and prediction persistence."
       },
-      image: null,
+      image: "/Projects/LakIA.png",
       technologies: ["Python", "Computer Vision", "SQL", "HTML/CSS"],
       liveUrl: "#",
       status: "ready",
@@ -407,13 +379,27 @@ const Projects = () => {
 
     // 6. Herramientas, Automatización e IoT
     {
+      id: 8,
+      title: "Confirmar",
+      description: {
+        es: "Herramienta PWA para gestión y confirmación de tareas y recordatorios con soporte offline completo y sincronización en la nube.",
+        en: "PWA utility for task and reminder management and confirmation with full offline support and cloud synchronization."
+      },
+      image: "/Projects/Confirmar.png",
+      technologies: ["Next.js", "React", "TypeScript", "Firebase", "Serwist PWA", "Tailwind CSS"],
+      liveUrl: "https://appconfirmacion.vercel.app",
+      status: "ready",
+      mainCategory: "toolsIoT",
+      category: "taskManagement"
+    },
+    {
       id: 28,
       title: "Generador QR",
       description: {
         es: "Herramienta web rápida y minimalista para generación y descarga instantánea de códigos QR personalizados.",
         en: "Fast, minimalist web utility for instant generation and download of customized QR codes."
       },
-      image: null,
+      image: "/Projects/Generador_QR.png",
       technologies: ["React", "Vite", "QRCode", "CSS3"],
       liveUrl: "https://generador-qr-plum.vercel.app",
       status: "ready",
@@ -427,7 +413,7 @@ const Projects = () => {
         es: "Aplicación multiplataforma en Flutter que controla mediante Bluetooth Low Energy (BLE) gafas de entrenamiento para pilotos con hardware ESP32.",
         en: "Cross-platform Flutter app controlling pilot training glasses over Bluetooth Low Energy (BLE) with custom ESP32 firmware."
       },
-      image: null,
+      image: "/Projects/Control_Gafas_EIHFA.png",
       technologies: ["Flutter", "Dart", "BLE", "ESP32", "C++ / Arduino"],
       liveUrl: "https://github.com/jnaveros40/control_gafas_eihfa",
       isRepoLink: true,
@@ -474,14 +460,7 @@ const Projects = () => {
           {filteredProjects.map(project => (
             <div key={project.id} className="project-card">
               <div className="project-image">
-                {project.image ? (
-                  <img src={project.image} alt={project.title} />
-                ) : (
-                  <div className="project-placeholder">
-                    <span className="project-placeholder-badge">{t(project.category)}</span>
-                    <span className="project-placeholder-title">{project.title}</span>
-                  </div>
-                )}
+                <img src={project.image} alt={project.title} />
                 <div className="project-overlay">
                   <div className="project-links">
                     {project.liveUrl && project.liveUrl !== '#' ? (
