@@ -56,7 +56,8 @@ const Projects = () => {
         es: "Plataforma integral para la gestión administrativa, control de predios y facturación de agua del distrito de adecuación de tierras Usocoello.",
         en: "Comprehensive platform for administrative management, land parcel control, and water billing for the Usocoello land improvement district."
       },
-      image: "/Projects/Usocoello.png",
+      image: "/Projects/Usocoello.jpg",
+      hoverImage: "/Projects/UsocoelloM.jpg",
       technologies: ["React", "TypeScript", "Vite", "Supabase", "React Query", "XLSX"],
       liveUrl: "https://usocoello.vercel.app",
       status: "ready",
@@ -70,7 +71,8 @@ const Projects = () => {
         es: "Sistema de dashboards, analítica y gestión de roles para Tecnoparque Tolima, con exportación de reportes PDF/Excel y visualización interactiva.",
         en: "Role-based management and analytics dashboard system for Tecnoparque Tolima, featuring PDF/Excel report exports and interactive charts."
       },
-      image: "/Projects/RedTecnoparque.png",
+      image: "/Projects/RedTecnoparque.jpg",
+      hoverImage: "/Projects/RedTecnoparquem.jpg",
       technologies: ["React", "TypeScript", "Supabase", "Firebase", "Chart.js", "Tailwind CSS"],
       liveUrl: "https://redtecnoparque.vercel.app",
       status: "ready",
@@ -84,7 +86,8 @@ const Projects = () => {
         es: "Plataforma web para la gestión integral de Seguridad y Salud en el Trabajo (SST), seguimiento normativo, reportes y comunicación automatizada.",
         en: "Web platform for comprehensive Occupational Health and Safety (OHS) management, compliance tracking, reporting, and automated communication."
       },
-      image: "/Projects/Previnnova.png",
+      image: "/Projects/Previnnova.jpg",
+      hoverImage: "/Projects/Previnnovam.jpg",
       technologies: ["React", "TypeScript", "Vite", "Supabase", "Firebase", "Tailwind CSS"],
       liveUrl: "https://previnnova.vercel.app",
       status: "ready",
@@ -98,7 +101,8 @@ const Projects = () => {
         es: "Sistema de gestión comercial y punto de venta (POS) para administración de ventas, inventario, clientes, facturación PDF y analítica en tiempo real.",
         en: "Commercial management and Point of Sale (POS) system for sales, inventory, customer management, PDF invoicing, and real-time analytics."
       },
-      image: "/Projects/Komerizo.png",
+      image: "/Projects/Komerizo.jpg",
+      hoverImage: "/Projects/Komerizom.jpg",
       technologies: ["Next.js", "React", "TypeScript", "Supabase", "Tailwind CSS", "jsPDF"],
       liveUrl: "https://komerizo.vercel.app",
       status: "ready",
@@ -116,6 +120,7 @@ const Projects = () => {
         en: "Modern PWA for comprehensive spa management: interactive appointment booking, service plans, admin dashboard, and automated notifications."
       },
       image: "/Projects/Esencia_Viva.jpg",
+      hoverImage: "/Projects/Esencia_Vivam.jpg",
       technologies: ["React", "Vite", "Firebase", "Stripe", "FullCalendar", "PWA"],
       liveUrl: "https://esencia-viva.vercel.app/",
       status: "ready",
@@ -131,6 +136,7 @@ const Projects = () => {
         en: "Sports scouting platform for tracking and analyzing soccer players with advanced statistics and performance visualization."
       },
       image: "/Projects/Scouting_Goal.jpg",
+      hoverImage: "/Projects/Scouting_Goalm.jpg",
       technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Chart.js", "Node.js"],
       liveUrl: "https://scoutingoal.vercel.app/",
       status: "ready",
@@ -144,7 +150,8 @@ const Projects = () => {
         es: "Aplicación web progresiva orientada a servicios de salud y atención domiciliaria, con panel administrativo, control de usuarios y arquitectura escalable.",
         en: "Progressive web application for home healthcare services, featuring an administrative dashboard, user management, and scalable architecture."
       },
-      image: "/Projects/MediHogar.png",
+      image: "/Projects/MediHogar.jpg",
+      hoverImage: "/Projects/MediHogarm.jpg",
       technologies: ["React", "TypeScript", "Vite", "Supabase", "Firebase", "Tailwind CSS"],
       liveUrl: "https://medihogar-sable.vercel.app",
       status: "ready",
@@ -161,6 +168,7 @@ const Projects = () => {
         en: "Luxury real estate commerce platform featuring advanced search, premium property catalog, secure authentication, and cloud media optimization."
       },
       image: "/Projects/LujoReal.jpg",
+      hoverImage: "/Projects/LujoRealm.jpg",
       technologies: ["React", "TypeScript", "Firebase", "Firestore", "Cloudinary", "PWA"],
       liveUrl: "https://lujo-real-green.vercel.app",
       status: "inDevelopment",
@@ -174,7 +182,8 @@ const Projects = () => {
         es: "Plataforma web para la Asociación de Empleados Públicos del Municipio de Ibagué, orientada a la gestión comercial de servicios, convenios y beneficios de sus asociados.",
         en: "Web platform for the Public Employees Association of Ibagué, designed to manage member services, partner agreements, and benefits."
       },
-      image: "/Projects/Asoempubli.png",
+      image: "/Projects/Asoempubli.jpg",
+      hoverImage: "/Projects/Asoempublim.jpg",
       technologies: ["React", "TypeScript", "Vite", "Firebase", "Firestore", "React Router"],
       liveUrl: "https://asoempubli.vercel.app",
       status: "ready",
@@ -189,6 +198,7 @@ const Projects = () => {
         en: "Modern progressive tourism application for travelers and explorers: destination search, trip planning, bookings, and offline access."
       },
       image: "/Projects/keki.jpg",
+      hoverImage: "/Projects/kekim.jpg",
       technologies: ["TypeScript", "Vite", "PWA", "Supabase", "Cloudinary"],
       liveUrl: "https://keki-app.vercel.app",
       status: "inDevelopment",
@@ -202,7 +212,8 @@ const Projects = () => {
         es: "PWA y marketplace turístico multirol para descubrir experiencias en Cajamarca, conectando turistas, prestadores de servicios y administración.",
         en: "Multi-role tourism PWA and marketplace to discover experiences in Cajamarca, connecting travelers, service providers, and platform admins."
       },
-      image: "/Projects/Turismo_Cajamarca.png",
+      image: "/Projects/Turismo_Cajamarca.jpg",
+      hoverImage: "/Projects/Turismo_Cajamarca.jpg",
       technologies: ["React", "TypeScript", "Vite", "Supabase", "Zustand", "Zod"],
       liveUrl: "https://turismo-cajamarca.vercel.app",
       status: "ready",
@@ -216,7 +227,8 @@ const Projects = () => {
         es: "PWA interactiva de cultura cafetera que integra catálogo de productos artesanales, e-commerce, sistema de fidelización gamificado y minijuego.",
         en: "Interactive coffee culture PWA combining an artisanal product catalog, e-commerce, gamified loyalty system, and mini-game."
       },
-      image: "/Projects/Arakaffeto.png",
+      image: "/Projects/Arakaffeto.jpg",
+      hoverImage: "/Projects/Arakaffetom.jpg",
       technologies: ["React", "TypeScript", "Vite", "Supabase", "Tailwind CSS", "PWA"],
       liveUrl: "https://arakaffeto.vercel.app",
       status: "ready",
@@ -230,7 +242,8 @@ const Projects = () => {
         es: "PWA optimizada para la gestión, organización y control de inventario de figuras coleccionables y de acción con compresión de imágenes en cliente.",
         en: "Optimized PWA for managing, organizing, and tracking inventories of collectible and action figures with client-side image compression."
       },
-      image: "/Projects/Mis_Colecciones.png",
+      image: "/Projects/Mis_Colecciones.jpg",
+      hoverImage: "/Projects/Mis_Coleccionesm.jpg",
       technologies: ["React", "TypeScript", "Vite", "Supabase", "PWA"],
       liveUrl: "https://miscoleccionesapp.vercel.app",
       status: "ready",
@@ -247,6 +260,7 @@ const Projects = () => {
         en: "Educational ecosystem combining an adaptive learning web PWA with a Unity 3D Augmented Reality module to explore atomic models and chemical structures."
       },
       image: "/Projects/Atomic_Ed_Vision.jpg",
+      hoverImage: "/Projects/Atomic_Ed_Visionm.jpg",
       technologies: ["React", "TypeScript", "Firebase", "PWA", "Unity", "C#", "Augmented Reality"],
       liveUrl: "https://atomic-ed-vision.vercel.app/",
       status: "ready",
@@ -261,6 +275,7 @@ const Projects = () => {
         en: "Artificial intelligence learning platform with interactive courses, practical labs, and guided experimentation."
       },
       image: "/Projects/Learn_AI.jpg",
+      hoverImage: "/Projects/Learn_AIm.jpg",
       technologies: ["Next.js", "TypeScript", "Python", "TensorFlow", "OpenAI API"],
       liveUrl: "https://learn-ai-nu-seven.vercel.app/",
       status: "inDevelopment",
@@ -274,7 +289,8 @@ const Projects = () => {
         es: "Plataforma institucional para la gestión del programa Paz y Región de la Universidad de Ibagué, con accesos diferenciados y control de procesos.",
         en: "Institutional management platform for the Paz y Región program at Universidad de Ibagué, with role-separated access and workflow tracking."
       },
-      image: "/Projects/Paz_y_Region.png",
+      image: "/Projects/Paz_y_Region.jpg",
+      hoverImage: "/Projects/Paz_y_Regionm.jpg",
       technologies: ["React", "TypeScript", "Vite", "Supabase", "Playwright", "Vitest"],
       liveUrl: "https://pazregionunibague-sepia.vercel.app",
       status: "ready",
@@ -288,7 +304,8 @@ const Projects = () => {
         es: "Plataforma web con asistente conversacional impulsado por Gemini AI para acompañamiento emocional 24/7, autocuidado y comunidad segura.",
         en: "Web platform powered by a Gemini AI conversational assistant for 24/7 emotional support, self-care resources, and safe community spaces."
       },
-      image: "/Projects/Chatbot_Mia.png",
+      image: "/Projects/Chatbot_Mia.jpg",
+      hoverImage: "/Projects/Chatbot_Miam.jpg",
       technologies: ["Next.js", "React", "TypeScript", "Google Gemini API", "Tailwind CSS"],
       liveUrl: "https://chatbotmia-rho.vercel.app",
       status: "ready",
@@ -302,7 +319,8 @@ const Projects = () => {
         es: "Experiencia interactiva 3D ejecutada directamente en navegador mediante WebGL y Vite para visualización y entrenamiento técnico.",
         en: "Interactive 3D experience running directly in the browser via WebGL and Vite for technical visualization and training."
       },
-      image: "/Projects/FAC_WebGL.png",
+      image: "/Projects/FAC_WebGL.jpg",
+      hoverImage: "/Projects/FAC_WebGLm.jpg",
       technologies: ["WebGL", "Vite", "JavaScript", "HTML5", "Unity WebGL"],
       liveUrl: "https://fac-webgl.vercel.app",
       status: "ready",
@@ -344,7 +362,8 @@ const Projects = () => {
         es: "Software de reconocimiento y clasificación de imágenes desarrollado en Python con interfaz web y persistencia de predicciones.",
         en: "Image recognition and classification software built in Python with web interface and prediction persistence."
       },
-      image: "/Projects/LakIA.png",
+      image: "/Projects/LakIA.jpg",
+      hoverImage: "/Projects/LakIAm.jpg",
       technologies: ["Python", "Computer Vision", "SQL", "HTML/CSS"],
       liveUrl: "#",
       status: "ready",
@@ -361,7 +380,7 @@ const Projects = () => {
         en: "Personal financial management web application featuring expense analysis, budgets, dynamic charts, and financial planning."
       },
       image: "/Projects/my_Finanzas_App.jpg",
-      hoverImage: "/Projects/my_Finanzas_App M.jpg",
+      hoverImage: "/Projects/my_Finanzas_Appm.jpg",
       technologies: ["React", "Node.js", "MongoDB", "Chart.js", "Firebase Auth"],
       liveUrl: "https://jn-finanza-web.vercel.app/",
       status: "ready",
@@ -376,6 +395,7 @@ const Projects = () => {
         en: "Intelligent transportation system for SENA with real-time tracking, optimized routes, and user management."
       },
       image: "/Projects/sena_bus.jpg",
+      hoverImage: "/Projects/sena_busm.jpg",
       technologies: ["React", "Firebase", "Google Maps API", "PWA", "Vite"],
       liveUrl: "https://bus-sena.vercel.app/",
       status: "ready",
@@ -391,7 +411,8 @@ const Projects = () => {
         es: "Herramienta PWA para gestión y confirmación de tareas y recordatorios con soporte offline completo y sincronización en la nube.",
         en: "PWA utility for task and reminder management and confirmation with full offline support and cloud synchronization."
       },
-      image: "/Projects/Confirmar.png",
+      image: "/Projects/Confirmar.jpg",
+      hoverImage: "/Projects/Confirmarm.jpg",
       technologies: ["Next.js", "React", "TypeScript", "Firebase", "Serwist PWA", "Tailwind CSS"],
       liveUrl: "https://appconfirmacion.vercel.app",
       status: "ready",
@@ -405,7 +426,8 @@ const Projects = () => {
         es: "Herramienta web rápida y minimalista para generación y descarga instantánea de códigos QR personalizados.",
         en: "Fast, minimalist web utility for instant generation and download of customized QR codes."
       },
-      image: "/Projects/Generador_QR.png",
+      image: "/Projects/Generador_QR.jpg",
+      hoverImage: "/Projects/Generador_QRm.jpg",
       technologies: ["React", "Vite", "QRCode", "CSS3"],
       liveUrl: "https://generador-qr-plum.vercel.app",
       status: "ready",
@@ -419,7 +441,8 @@ const Projects = () => {
         es: "Aplicación multiplataforma en Flutter que controla mediante Bluetooth Low Energy (BLE) gafas de entrenamiento para pilotos con hardware ESP32.",
         en: "Cross-platform Flutter app controlling pilot training glasses over Bluetooth Low Energy (BLE) with custom ESP32 firmware."
       },
-      image: "/Projects/Control_Gafas_EIHFA.png",
+      image: "/Projects/Control_Gafas_EIHFA.jpg",
+      hoverImage: "/Projects/Control_Gafas_EIHFAm.jpg",
       technologies: ["Flutter", "Dart", "BLE", "ESP32", "C++ / Arduino"],
       liveUrl: "https://github.com/jnaveros40/control_gafas_eihfa",
       isRepoLink: true,
@@ -471,46 +494,46 @@ const Projects = () => {
             />
           )}
           <div className="project-overlay">
-          <div className="project-links">
-            {project.liveUrl && project.liveUrl !== '#' ? (
-              <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="btn btn-sm">
-                {project.isRepoLink ? t('viewRepo') : t('viewApp')}
-              </a>
-            ) : (
-              <span className="project-no-demo">{t('noLiveDemo')}</span>
-            )}
+            <div className="project-links">
+              {project.liveUrl && project.liveUrl !== '#' ? (
+                <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="btn btn-sm">
+                  {project.isRepoLink ? t('viewRepo') : t('viewApp')}
+                </a>
+              ) : (
+                <span className="project-no-demo">{t('noLiveDemo')}</span>
+              )}
+            </div>
           </div>
         </div>
-      </div>
 
-      <div className="project-content">
-        <div className="project-header">
-          <div className="project-title-section">
-            <h3>{project.title}</h3>
-            <span className="project-category">{t(project.category)}</span>
+        <div className="project-content">
+          <div className="project-header">
+            <div className="project-title-section">
+              <h3>{project.title}</h3>
+              <span className="project-category">{t(project.category)}</span>
+            </div>
+            <span className={`status ${project.status.toLowerCase().replace(' ', '-')}`}>
+              {t(project.status)}
+            </span>
           </div>
-          <span className={`status ${project.status.toLowerCase().replace(' ', '-')}`}>
-            {t(project.status)}
-          </span>
-        </div>
-        <p>{project.description[language]}</p>
-        <div className="project-tech">
-          {project.technologies.map(tech => (
-            <span key={tech} className="tech-tag">{tech}</span>
-          ))}
-        </div>
-        <div className="project-card-actions">
-          <a
-            href={getQuoteUrl(project.title)}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="quote-link"
-          >
-            {t('quoteSimilar')} →
-          </a>
+          <p>{project.description[language]}</p>
+          <div className="project-tech">
+            {project.technologies.map(tech => (
+              <span key={tech} className="tech-tag">{tech}</span>
+            ))}
+          </div>
+          <div className="project-card-actions">
+            <a
+              href={getQuoteUrl(project.title)}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="quote-link"
+            >
+              {t('quoteSimilar')} →
+            </a>
+          </div>
         </div>
       </div>
-    </div>
     );
   };
 
