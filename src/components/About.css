@@ -156,8 +156,53 @@
 }
 
 @media (max-width: 768px) {
+  .about-text h2 {
+    font-size: 1.75rem;
+    margin-bottom: 18px;
+  }
+
+  .about-text .lead {
+    font-size: 1rem;
+    margin-bottom: 12px;
+  }
+
+  .about-text p {
+    font-size: 0.9rem;
+    line-height: 1.55;
+    margin-bottom: 12px;
+  }
+
+  .team-pillars {
+    margin-top: 28px;
+  }
+
+  .team-pillars h3 {
+    font-size: 1.25rem;
+  }
+
+  .team-pillars-sub {
+    font-size: 0.88rem;
+    margin-bottom: 14px !important;
+  }
+
   .team-pillars-grid {
     grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .team-pillar-card {
+    padding: 13px 15px;
+    border-radius: 12px;
+  }
+
+  .team-pillar-card h4 {
+    font-size: 0.96rem;
+    margin-bottom: 4px;
+  }
+
+  .team-pillar-card p {
+    font-size: 0.84rem;
+    line-height: 1.45;
   }
 }
 
@@ -206,8 +251,26 @@
   }
   
   .about-stats {
-    grid-template-columns: 1fr;
-    gap: 20px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-top: 22px;
+  }
+
+  .stat {
+    padding: 12px 6px;
+    border-radius: 12px;
+    border-width: 1px;
+  }
+
+  .stat h3 {
+    font-size: 1.45rem;
+    margin-bottom: 4px;
+  }
+
+  .stat span {
+    font-size: 10.5px;
+    line-height: 1.25;
+    display: block;
   }
   
   .image-placeholder {

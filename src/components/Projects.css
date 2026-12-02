@@ -660,44 +660,97 @@
   }
 
   .projects-header {
-    margin-bottom: 28px;
+    margin-bottom: 22px;
   }
 
   .projects-header h2 {
-    font-size: 1.85rem;
+    font-size: 1.75rem;
+    margin-bottom: 14px;
   }
 
   .projects-header p {
-    font-size: 1rem;
+    font-size: 0.94rem;
   }
 
   .projects-filters {
-    gap: 8px;
-    margin-bottom: 28px;
+    gap: 6px;
+    margin-bottom: 22px;
   }
 
   .filter-btn {
-    padding: 7px 12px;
-    font-size: 0.82rem;
+    padding: 6px 10px;
+    font-size: 0.78rem;
+    gap: 6px;
+  }
+
+  .filter-count {
+    min-width: 18px;
+    height: 18px;
+    font-size: 0.7rem;
   }
 
   .projects-grid {
     grid-template-columns: 1fr;
-    gap: 18px;
+    gap: 14px;
+    margin-bottom: 32px;
   }
 
   .project-image {
-    height: 185px;
+    height: 165px;
   }
 
   .project-content {
-    padding: 18px;
+    padding: 15px;
   }
   
   .project-header {
-    flex-direction: column;
-    gap: 10px;
+    flex-direction: row;
+    gap: 8px;
     align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 10px;
+  }
+
+  .project-title-section h3 {
+    font-size: 1.15rem;
+    margin-bottom: 4px;
+  }
+
+  .project-category {
+    font-size: 10.5px;
+    padding: 3px 9px;
+  }
+
+  .status {
+    padding: 4px 10px;
+    font-size: 10px;
+    flex-shrink: 0;
+  }
+
+  .project-content p {
+    font-size: 0.88rem;
+    line-height: 1.48;
+    margin-bottom: 12px;
+  }
+
+  .project-tech {
+    gap: 6px;
+    margin-bottom: 4px;
+  }
+
+  .tech-tag {
+    padding: 4px 9px;
+    font-size: 0.74rem;
+  }
+
+  .project-card-actions {
+    margin-top: 10px;
+    padding-top: 10px;
+  }
+
+  .quote-link {
+    font-size: 0.82rem;
+    padding: 5px 12px;
   }
   
   .projects-stats {
