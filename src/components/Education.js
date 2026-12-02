@@ -9,43 +9,61 @@ const Education = () => {
     {
       id: 1,
       degree: {
-        es: "Juan Naveros — Fundador & Lead Software Engineer",
-        en: "Juan Naveros — Founder & Lead Software Engineer"
+        es: "Ingeniería de Sistemas & Software Empresarial",
+        en: "Systems Engineering & Enterprise Software"
       },
-      institution: "IngNavs | Ingeniería de Mantenimiento — Universidad de San Gil",
-      period: "2018 - 2022",
-      location: "Colombia",
+      institution: {
+        es: "Arquitectura Cloud, Web, Móvil e IA",
+        en: "Cloud, Web, Mobile & AI Architecture"
+      },
+      period: "Software",
+      location: {
+        es: "Desarrollo a la Medida",
+        en: "Custom Engineering"
+      },
       description: {
-        es: "Dirección técnica y arquitectura de soluciones digitales, integrando desarrollo Full Stack, automatización y sistemas en tiempo real.",
-        en: "Technical direction and digital solutions architecture, integrating Full Stack development, automation and real-time systems."
+        es: "Especialistas en plataformas corporativas, ERPs, sistemas multirol con seguridad JWT, analítica de datos e inteligencia artificial aplicada.",
+        en: "Specialists in corporate platforms, ERPs, role-based systems with JWT security, data analytics, and applied artificial intelligence."
       },
       achievements: {
         es: [
-          "Liderazgo técnico en más de 30 proyectos web, móviles y empresariales",
-          "Tesis meritoria en sistemas de adquisición y control de datos en tiempo real (4.6/5.0)"
+          "Más de 30 sistemas web, móviles y empresariales en producción",
+          "Arquitecturas escalables orientadas a control operativo y ventas"
         ],
         en: [
-          "Technical leadership across 30+ web, mobile and enterprise projects",
-          "Meritorious thesis on real-time data acquisition and control systems (4.6/5.0)"
+          "30+ web, mobile, and enterprise systems in production",
+          "Scalable architectures focused on operational control and sales"
         ]
       }
     },
     {
       id: 2,
       degree: {
-        es: "Formación Base en Ingeniería & Tecnología",
-        en: "Engineering & Technology Foundation"
+        es: "Ingeniería Electromecánica, Automatización & IoT",
+        en: "Electromechanical Engineering, Automation & IoT"
       },
-      institution: "Universidad de Ibagué",
-      period: "2016 - 2018",
-      location: "Ibagué, Tolima, Colombia",
+      institution: {
+        es: "Hardware, Telemetría & Procesos de Planta",
+        en: "Hardware, Telemetry & Plant Processes"
+      },
+      period: "Industria & IoT",
+      location: {
+        es: "Integración en Campo",
+        en: "Field Integration"
+      },
       description: {
-        es: "Base sólida en ingeniería aplicada, automatización industrial y desarrollo de software orientado a procesos reales.",
-        en: "Strong foundation in applied engineering, industrial automation and process-oriented software development."
+        es: "Conocimiento directo de maquinaria, sensores, microcontroladores (ESP32 / BLE) y adquisición de datos en tiempo real para digitalizar operaciones reales.",
+        en: "Hands-on expertise with machinery, sensors, microcontrollers (ESP32 / BLE), and real-time data acquisition to digitize physical operations."
       },
       achievements: {
-        es: ["Proyecto final destacado", "Especialización continua en tecnologías web modernas"],
-        en: ["Outstanding final project", "Continuous specialization in modern web technologies"]
+        es: [
+          "Integración de software empresarial con dispositivos IoT y planta",
+          "Digitalización de flujos industriales y control de procesos"
+        ],
+        en: [
+          "Integration of enterprise software with IoT devices and plant floors",
+          "Digitization of industrial workflows and process control"
+        ]
       }
     }
   ];
@@ -54,36 +72,50 @@ const Education = () => {
     {
       id: 1,
       title: {
-        es: "Desarrollador de aplicaciones WEB",
-        en: "WEB Application Developer"
+        es: "Industria de Alimentos y Bebidas",
+        en: "Food & Beverage Industry"
       },
-      issuer: "Universidad de Caldas",
-      date: "2022",
-      credentialId: "U-CALDAS-789"
+      issuer: {
+        es: "Embotelladoras de bebidas y plantas procesadoras de aves",
+        en: "Beverage bottling plants & poultry processing facilities"
+      },
+      date: { es: "Proceso Industrial", en: "Industrial Process" }
     },
     {
       id: 2,
-      title: "React - The Complete Guide",
-      issuer: "Udemy",
-      date: "2022",
-      credentialId: "UC-REACT-123"
+      title: {
+        es: "Manejo de Gas, Energía & Recursos Hídricos",
+        en: "Gas Handling, Energy & Water Resources"
+      },
+      issuer: {
+        es: "Operación de gas, telemetría y distritos de adecuación de tierras",
+        en: "Gas operations, telemetry, and land & water districts"
+      },
+      date: { es: "Infraestructura", en: "Infrastructure" }
     },
     {
       id: 3,
       title: {
-        es: "Formulación y Evaluación de Proyectos",
-        en: "Project Formulation and Evaluation"
+        es: "Salud, IPS & Seguridad Laboral (SST)",
+        en: "Healthcare, Clinics & Workplace Safety (OHS)"
       },
-      issuer: "Sena",
-      date: "2022",
-      credentialId: "NODE-456789"
+      issuer: {
+        es: "Habilitación Res. 3100, salud domiciliaria y cumplimiento normativo",
+        en: "Res. 3100 accreditation, home healthcare & compliance"
+      },
+      date: { es: "Sector Salud", en: "Healthcare" }
     },
     {
       id: 4,
-      title: "Scrum Master Certified",
-      issuer: "Scrum Alliance",
-      date: "2021",
-      credentialId: "CSM-789012"
+      title: {
+        es: "Inmobiliario, LegalTech & Comercio POS",
+        en: "Real Estate, LegalTech & Retail POS"
+      },
+      issuer: {
+        es: "ERPs inmobiliarios, gestión jurídica y puntos de venta con analítica",
+        en: "Real estate ERPs, legal case management & POS analytics"
+      },
+      date: { es: "Corporativo", en: "Enterprise" }
     }
   ];
 
@@ -107,8 +139,8 @@ const Education = () => {
                     <span className="period">{edu.period}</span>
                   </div>
                   <div className="card-body">
-                    <h5>{edu.institution}</h5>
-                    <p className="location">{edu.location}</p>
+                    <h5>{typeof edu.institution === 'object' ? edu.institution[language] : edu.institution}</h5>
+                    <p className="location">{typeof edu.location === 'object' ? edu.location[language] : edu.location}</p>
                     <p className="description">
                       {typeof edu.description === 'object' ? edu.description[language] : edu.description}
                     </p>
@@ -131,10 +163,10 @@ const Education = () => {
                 <div key={cert.id} className="certification-card">
                   <div className="cert-header">
                     <h4>{typeof cert.title === 'object' ? cert.title[language] : cert.title}</h4>
-                    <span className="cert-date">{cert.date}</span>
+                    <span className="cert-date">{typeof cert.date === 'object' ? cert.date[language] : cert.date}</span>
                   </div>
                   <div className="cert-body">
-                    <p className="issuer">{cert.issuer}</p>
+                    <p className="issuer">{typeof cert.issuer === 'object' ? cert.issuer[language] : cert.issuer}</p>
                   </div>
                 </div>
               ))}

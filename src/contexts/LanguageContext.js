@@ -81,11 +81,11 @@ const translations = {
     experienceTitle: "Nuestras Soluciones",
     experienceSubtitle: "Áreas de especialidad y arquitectura de software en IngNavs",
     
-    // Education section (Liderazgo & Respaldo Técnico)
-    educationTitle: "Liderazgo & Respaldo Técnico",
-    educationSubtitle: "Dirección de ingeniería y certificaciones que respaldan cada entrega",
-    formalEducation: "Dirección Técnica",
-    certifications: "Certificaciones",
+    // Education section (Respaldo Técnico & Experiencia Sectorial)
+    educationTitle: "Respaldo Técnico & Experiencia Sectorial",
+    educationSubtitle: "Equipo multidisciplinario que une software empresarial, automatización e ingeniería de procesos reales",
+    formalEducation: "Equipo Multidisciplinario",
+    certifications: "Sectores y Procesos Implementados",
     
     // PWA Install Prompt
     installPortfolio: "Instalar IngNavs",
@@ -222,10 +222,10 @@ const translations = {
     experienceSubtitle: "Core areas of expertise and software architecture at IngNavs",
     
     // Education section
-    educationTitle: "Leadership & Technical Backing",
-    educationSubtitle: "Engineering leadership and certifications behind every delivery",
-    formalEducation: "Technical Leadership",
-    certifications: "Certifications",
+    educationTitle: "Technical Backing & Industry Experience",
+    educationSubtitle: "Multidisciplinary team uniting enterprise software, automation, and real-world process engineering",
+    formalEducation: "Multidisciplinary Team",
+    certifications: "Industries & Processes Delivered",
     
     // PWA Install Prompt
     installPortfolio: "Install IngNavs",

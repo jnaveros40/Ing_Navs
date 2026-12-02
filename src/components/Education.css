@@ -261,10 +261,10 @@
 
 .cert-date {
   font-size: 12px;
-  color: var(--pure-white);
-  font-weight: 600;
+  color: var(--primary-black);
+  font-weight: 700;
   background: var(--gold-gradient);
-  padding: 6px 12px;
+  padding: 5px 12px;
   border-radius: 15px;
   white-space: nowrap;
   box-shadow: 0 2px 8px rgba(255, 215, 0, 0.3);
@@ -286,41 +286,88 @@
 /* Responsive */
 @media (max-width: 768px) {
   .education {
-    padding: 60px 0;
+    padding: 36px 0;
+  }
+
+  .education-header {
+    margin-bottom: 28px;
   }
   
   .education-header h2 {
-    font-size: 2.2rem;
+    font-size: 1.75rem;
+    margin-bottom: 12px;
+  }
+
+  .education-header p {
+    font-size: 0.94rem;
   }
   
   .education-content {
     grid-template-columns: 1fr;
-    gap: 50px;
+    gap: 28px;
   }
   
   .education-section h3,
   .certifications-section h3 {
-    font-size: 1.7rem;
+    font-size: 1.35rem;
+    margin-bottom: 16px;
+  }
+
+  .education-list,
+  .certifications-grid {
+    gap: 14px;
   }
   
   .education-card,
   .certification-card {
-    padding: 25px;
+    padding: 16px;
+    border-radius: 14px;
   }
   
   .card-header {
-    flex-direction: column;
-    gap: 12px;
+    flex-direction: row;
+    gap: 8px;
     align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 10px;
+  }
+
+  .card-header h4 {
+    font-size: 1.05rem;
+    margin-right: 6px;
+  }
+
+  .card-body h5 {
+    font-size: 0.96rem;
+  }
+
+  .card-body .description,
+  .achievements li {
+    font-size: 0.88rem;
+    line-height: 1.48;
   }
   
   .cert-header {
-    flex-direction: column;
-    gap: 10px;
+    flex-direction: row;
+    gap: 8px;
     align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 8px;
   }
   
   .cert-header h4 {
-    margin-right: 0;
+    font-size: 1.02rem;
+    margin-right: 6px;
+  }
+
+  .cert-date,
+  .period {
+    font-size: 10.5px;
+    padding: 4px 9px;
+  }
+
+  .cert-body .issuer {
+    font-size: 0.9rem;
+    margin-bottom: 0;
   }
 }
