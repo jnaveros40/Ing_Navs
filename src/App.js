@@ -3,6 +3,7 @@ import Header from './components/Header';
 import About from './components/About';
 import Skills from './components/Skills';
 import Projects from './components/Projects';
+import ProcessAndPlans from './components/ProcessAndPlans';
 import Experience from './components/Experience';
 import Education from './components/Education';
 import Contact from './components/Contact';
@@ -18,10 +19,11 @@ function App() {
         <main>
           <Experience />
           <Projects />
+          <ProcessAndPlans />
           <About />
           <Education />
-          <Skills />
           <Contact />
+          <Skills />
         </main>
         <WhatsAppFloat />
         <PWAInstallPrompt />

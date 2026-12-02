@@ -694,6 +694,20 @@ const Projects = () => {
           <div className="featured-grid">
             {featuredProjects.map(project => renderProjectCard(project, true))}
           </div>
+          <div className="featured-mid-cta">
+            <div className="featured-mid-cta-text">
+              <h3>{t('midCtaTitle')}</h3>
+              <p>{t('midCtaSubtitle')}</p>
+            </div>
+            <a
+              href={getQuoteUrl(t('midCtaSubject'))}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-primary"
+            >
+              {t('midCtaBtn')} →
+            </a>
+          </div>
         </div>
 
         <div className="projects-header">

@@ -1,0 +1,322 @@
+.process-plans {
+  background: var(--pure-white);
+  position: relative;
+}
+
+.pp-header {
+  text-align: center;
+  margin-bottom: 42px;
+}
+
+.pp-plans-header {
+  margin-top: 64px;
+}
+
+.pp-header h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--primary-black);
+  margin-bottom: 16px;
+  position: relative;
+  display: inline-block;
+}
+
+.pp-header h2::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 4px;
+  background: var(--gold-gradient);
+  border-radius: 2px;
+}
+
+.pp-header p {
+  font-size: 1.12rem;
+  color: var(--dark-grey);
+}
+
+/* 4-Step Process */
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.process-card {
+  background: var(--off-white);
+  border: 1px solid var(--medium-grey);
+  border-top: 4px solid var(--primary-gold);
+  border-radius: 16px;
+  padding: 24px 20px;
+  text-align: left;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.process-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+}
+
+.process-num {
+  display: inline-block;
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #8a6800;
+  margin-bottom: 10px;
+}
+
+.process-card h3 {
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: var(--primary-black);
+  margin-bottom: 8px;
+}
+
+.process-card p {
+  font-size: 0.92rem;
+  color: var(--dark-grey);
+  line-height: 1.55;
+}
+
+/* 3 Plans */
+.plans-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.plan-card {
+  background: var(--off-white);
+  border: 1.5px solid var(--medium-grey);
+  border-radius: 18px;
+  padding: 28px 24px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.plan-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.09);
+}
+
+.plan-card.plan-featured {
+  background: var(--black-gradient);
+  border-color: var(--primary-gold);
+  color: var(--pure-white);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.22);
+}
+
+.plan-badge {
+  align-self: flex-start;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: rgba(255, 215, 0, 0.18);
+  color: #8a6800;
+  border: 1px solid var(--accent-gold);
+  margin-bottom: 14px;
+}
+
+.plan-featured .plan-badge {
+  background: var(--gold-gradient);
+  color: var(--primary-black);
+  border-color: transparent;
+}
+
+.plan-card h3 {
+  font-size: 1.28rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--primary-black);
+}
+
+.plan-featured h3 {
+  color: var(--pure-white);
+}
+
+.plan-desc {
+  font-size: 0.92rem;
+  color: var(--dark-grey);
+  line-height: 1.5;
+  margin-bottom: 16px;
+}
+
+.plan-featured .plan-desc {
+  color: #d4d7df;
+}
+
+.plan-bullets {
+  list-style: none;
+  margin: 0 0 22px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.plan-bullets li {
+  font-size: 0.9rem;
+  color: var(--primary-black);
+  padding-left: 18px;
+  position: relative;
+  line-height: 1.45;
+}
+
+.plan-featured .plan-bullets li {
+  color: var(--off-white);
+}
+
+.plan-bullets li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #b8860b;
+  font-weight: 700;
+}
+
+.plan-featured .plan-bullets li::before {
+  color: var(--primary-gold);
+}
+
+.btn-outline-dark {
+  background: transparent;
+  color: var(--primary-black);
+  border: 1.5px solid var(--primary-black);
+}
+
+.btn-outline-dark:hover {
+  background: var(--primary-black);
+  color: var(--primary-gold);
+}
+
+/* Outcomes Strip */
+.outcomes-strip {
+  margin-top: 52px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.outcome-card {
+  background: #141418;
+  border: 1px solid rgba(255, 215, 0, 0.32);
+  border-radius: 16px;
+  padding: 22px 20px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.outcome-metric {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--primary-gold);
+}
+
+.outcome-quote {
+  font-size: 0.92rem;
+  color: var(--off-white);
+  line-height: 1.5;
+  flex: 1;
+}
+
+.outcome-sector {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #a8adb8;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+  .process-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .plans-grid,
+  .outcomes-strip {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .pp-header {
+    margin-bottom: 22px;
+  }
+
+  .pp-plans-header {
+    margin-top: 38px;
+  }
+
+  .pp-header h2 {
+    font-size: 1.75rem;
+    margin-bottom: 12px;
+  }
+
+  .pp-header p {
+    font-size: 0.94rem;
+  }
+
+  .process-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .process-card {
+    padding: 14px 12px;
+    border-radius: 12px;
+  }
+
+  .process-num {
+    font-size: 1.1rem;
+    margin-bottom: 4px;
+  }
+
+  .process-card h3 {
+    font-size: 0.95rem;
+    margin-bottom: 4px;
+  }
+
+  .process-card p {
+    font-size: 0.8rem;
+    line-height: 1.4;
+  }
+
+  .plans-grid {
+    gap: 14px;
+  }
+
+  .plan-card {
+    padding: 18px 16px;
+    border-radius: 14px;
+  }
+
+  .plan-card h3 {
+    font-size: 1.1rem;
+  }
+
+  .plan-desc,
+  .plan-bullets li {
+    font-size: 0.86rem;
+  }
+
+  .outcomes-strip {
+    margin-top: 28px;
+    gap: 12px;
+  }
+
+  .outcome-card {
+    padding: 16px;
+    border-radius: 14px;
+  }
+}
