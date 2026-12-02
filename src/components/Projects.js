@@ -36,7 +36,7 @@ const Projects = () => {
         es: "Sistema de gestión inmobiliaria moderno desarrollado con React y Vite. Incluye administración de propiedades, dashboard analítico, gestión de usuarios y diseño responsive con Material-UI.",
         en: "Modern real estate management system developed with React and Vite. Includes property administration, analytical dashboard, user management, and responsive Material-UI design."
       },
-      image: "/Projects/InmoSoft.jpg",
+      image: "/Projects/InmoSoftn.jpg",
       hoverImage: "/Projects/InmoSoftM.jpg",
       technologies: ["React", "TypeScript", "Vite", "Material-UI", "Node.js", "PostgreSQL"],
       liveUrl: "https://inmosofts.vercel.app/",
@@ -51,7 +51,7 @@ const Projects = () => {
         es: "Plataforma web institucional y e-commerce para Grupo Ceiba Colombia, organización BIC de agricultura sostenible. Incluye tienda online con carrito persistente, panel administrativo, chatbot inteligente y SEO avanzado.",
         en: "Institutional web platform and e-commerce for Grupo Ceiba Colombia, a BIC sustainable agriculture organization. Includes online store with persistent cart, admin panel, smart chatbot, and advanced SEO."
       },
-      image: "/Projects/Grupo_Ceiba.jpg",
+      image: "/Projects/Grupo_Ceibane.jpg",
       technologies: ["React", "TypeScript", "Material-UI", "Node.js", "PostgreSQL"],
       liveUrl: "https://grupoceibacolombia.com.co/",
       status: "ready",
@@ -166,7 +166,7 @@ const Projects = () => {
         es: "PWA moderna para la gestión integral de un spa: reserva de citas con calendario interactivo, planes de servicios, panel administrativo y notificaciones automáticas.",
         en: "Modern PWA for comprehensive spa management: interactive appointment booking, service plans, admin dashboard, and automated notifications."
       },
-      image: "/Projects/Esencia_Viva.jpg",
+      image: "/Projects/Esencia_Vivan.jpg",
       hoverImage: "/Projects/Esencia_Vivam.jpg",
       technologies: ["React", "Vite", "Firebase", "Stripe", "FullCalendar", "PWA"],
       liveUrl: "https://esencia-viva.vercel.app/",
@@ -181,7 +181,7 @@ const Projects = () => {
         es: "Plataforma de scouting deportivo para análisis y seguimiento de jugadores de fútbol con estadísticas avanzadas y visualización de rendimiento.",
         en: "Sports scouting platform for tracking and analyzing soccer players with advanced statistics and performance visualization."
       },
-      image: "/Projects/Scouting_Goal.jpg",
+      image: "/Projects/Scouting_Goaln.jpg",
       hoverImage: "/Projects/Scouting_Goalm.jpg",
       technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Chart.js", "Node.js"],
       liveUrl: "https://scoutingoal.vercel.app/",
@@ -241,7 +241,7 @@ const Projects = () => {
         es: "Plataforma comercial de bienes raíces de lujo con búsqueda avanzada, catálogo de propiedades premium, autenticación segura y optimización de medios en la nube.",
         en: "Luxury real estate commerce platform featuring advanced search, premium property catalog, secure authentication, and cloud media optimization."
       },
-      image: "/Projects/LujoReal.jpg",
+      image: "/Projects/LujoRealn.jpg",
       hoverImage: "/Projects/LujoRealm.jpg",
       technologies: ["React", "TypeScript", "Firebase", "Firestore", "Cloudinary", "PWA"],
       liveUrl: "https://lujo-real-green.vercel.app",
@@ -271,7 +271,7 @@ const Projects = () => {
         es: "Aplicación progresiva de turismo moderna para viajeros y exploradores: búsqueda de destinos, planificación de viajes, reservas y acceso offline.",
         en: "Modern progressive tourism application for travelers and explorers: destination search, trip planning, bookings, and offline access."
       },
-      image: "/Projects/keki.jpg",
+      image: "/Projects/kekin.jpg",
       hoverImage: "/Projects/kekim.jpg",
       technologies: ["TypeScript", "Vite", "PWA", "Supabase", "Cloudinary"],
       liveUrl: "https://keki-app.vercel.app",
@@ -331,7 +331,7 @@ const Projects = () => {
         es: "E-commerce tecnológico con catálogo administrable, configurador de compatibilidad de hardware, motor de recomendaciones fitScore y asistente conversacional IA (Nova).",
         en: "Tech e-commerce platform with manageable catalog, hardware compatibility configurator, fitScore recommendation engine, and AI conversational assistant (Nova)."
       },
-      image: "/Projects/NovaRealm.jpg",
+      image: "/Projects/NovaReal.jpg",
       hoverImage: "/Projects/NovaRealmm.jpg",
       technologies: ["Next.js", "React", "TypeScript", "NestJS", "libSQL / Turso", "IA"],
       liveUrl: "https://nova-realm-roan.vercel.app",
@@ -348,7 +348,7 @@ const Projects = () => {
         es: "Ecosistema educativo que combina una plataforma web PWA de aprendizaje adaptativo con un módulo de Realidad Aumentada en Unity 3D para explorar modelos atómicos y estructuras químicas.",
         en: "Educational ecosystem combining an adaptive learning web PWA with a Unity 3D Augmented Reality module to explore atomic models and chemical structures."
       },
-      image: "/Projects/Atomic_Ed_Vision.jpg",
+      image: "/Projects/Atomic_Ed_Visionn.jpg",
       hoverImage: "/Projects/Atomic_Ed_Visionm.jpg",
       technologies: ["React", "TypeScript", "Firebase", "PWA", "Unity", "C#", "Augmented Reality"],
       liveUrl: "https://atomic-ed-vision.vercel.app/",
@@ -363,7 +363,7 @@ const Projects = () => {
         es: "Plataforma de aprendizaje de inteligencia artificial con cursos interactivos, laboratorios prácticos y experimentación guiada.",
         en: "Artificial intelligence learning platform with interactive courses, practical labs, and guided experimentation."
       },
-      image: "/Projects/Learn_AI.jpg",
+      image: "/Projects/Learn_AIn.jpg",
       hoverImage: "/Projects/Learn_AIm.jpg",
       technologies: ["Next.js", "TypeScript", "Python", "TensorFlow", "OpenAI API"],
       liveUrl: "https://learn-ai-nu-seven.vercel.app/",
@@ -501,7 +501,7 @@ const Projects = () => {
         es: "Aplicación web de gestión financiera personal con análisis de gastos, presupuestos, gráficos dinámicos y planificación financiera.",
         en: "Personal financial management web application featuring expense analysis, budgets, dynamic charts, and financial planning."
       },
-      image: "/Projects/my_Finanzas_App.jpg",
+      image: "/Projects/my_Finanzas_Appn.jpg",
       hoverImage: "/Projects/my_Finanzas_Appm.jpg",
       technologies: ["React", "Node.js", "MongoDB", "Chart.js", "Firebase Auth"],
       liveUrl: "https://jn-finanza-web.vercel.app/",
@@ -516,7 +516,7 @@ const Projects = () => {
         es: "Sistema de transporte inteligente para el SENA con seguimiento en tiempo real, rutas optimizadas y gestión de usuarios.",
         en: "Intelligent transportation system for SENA with real-time tracking, optimized routes, and user management."
       },
-      image: "/Projects/sena_bus.jpg",
+      image: "/Projects/sena_busn.jpg",
       hoverImage: "/Projects/sena_busm.jpg",
       technologies: ["React", "Firebase", "Google Maps API", "PWA", "Vite"],
       liveUrl: "https://bus-sena.vercel.app/",
