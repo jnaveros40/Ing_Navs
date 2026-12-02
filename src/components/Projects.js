@@ -295,7 +295,6 @@ const Projects = () => {
       hoverImage: "/Projects/NovaRealmm.jpg",
       technologies: ["Next.js", "React", "TypeScript", "NestJS", "libSQL / Turso", "IA"],
       liveUrl: "https://nova-realm-roan.vercel.app",
-      collaborators: ["IngenieroCui"],
       status: "ready",
       mainCategory: "commerceTourism",
       category: "aiCommerce"
@@ -432,7 +431,6 @@ const Projects = () => {
       technologies: ["Next.js 15", "React 19", "TypeScript", "Tailwind CSS", "Node.js", "MongoDB", "JWT"],
       liveUrl: "https://github.com/Jaime9745/Agrokaizen",
       isRepoLink: true,
-      collaborators: ["Jaime Rodríguez"],
       status: "ready",
       mainCategory: "edTechAI",
       category: "edTechPlatform"
@@ -448,7 +446,6 @@ const Projects = () => {
       hoverImage: "/Projects/FotoSearchm.jpg",
       technologies: ["Flutter", "Dart", "MobileCLIP", "ONNX Runtime", "SQLite", "FastAPI", "Python"],
       liveUrl: "https://fotosearch-theta.vercel.app",
-      collaborators: ["IngenieroCui"],
       status: "ready",
       mainCategory: "edTechAI",
       category: "imageRecognition"
@@ -464,7 +461,6 @@ const Projects = () => {
       hoverImage: "/Projects/Ensamble_Anvis_VRm.jpg",
       technologies: ["Unity 3D", "C#", "VR / XR", "Simulación 3D"],
       liveUrl: "#",
-      collaborators: ["Alejo Ruiz"],
       status: "ready",
       mainCategory: "edTechAI",
       category: "vrSimulation"
@@ -480,7 +476,6 @@ const Projects = () => {
       hoverImage: "/Projects/Caja_90_VRm.jpg",
       technologies: ["Unity 3D", "C#", "VR / XR", "Interacción 3D"],
       liveUrl: "#",
-      collaborators: ["Alejo Ruiz"],
       status: "ready",
       mainCategory: "edTechAI",
       category: "vrSimulation"
