@@ -27,7 +27,7 @@ const About = () => {
                 <span>{t('yearsExperience')}</span>
               </div>
               <div className="stat">
-                <h3>25+</h3>
+                <h3>30+</h3>
                 <span>{t('projectsCompleted')}</span>
               </div>
               <div className="stat">

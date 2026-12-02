@@ -137,6 +137,7 @@ const translations = {
     dataAutomation: "Automatización & Datos",
     healthQuality: "Calidad & Habilitación en Salud",
     legalTech: "LegalTech & Gestión de Casos",
+    aiCommerce: "E-Commerce & IA",
     teamCredit: "Desarrollado con"
   },
   en: {
@@ -265,6 +266,7 @@ const translations = {
     dataAutomation: "Automation & Data",
     healthQuality: "Healthcare Quality & Accreditation",
     legalTech: "LegalTech & Case Management",
+    aiCommerce: "AI E-Commerce",
     teamCredit: "Built with"
   }
 };

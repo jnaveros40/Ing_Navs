@@ -21,11 +21,11 @@ const Education = () => {
       },
       achievements: {
         es: [
-          "Liderazgo técnico en más de 25 proyectos web, móviles y empresariales",
+          "Liderazgo técnico en más de 30 proyectos web, móviles y empresariales",
           "Tesis meritoria en sistemas de adquisición y control de datos en tiempo real (4.6/5.0)"
         ],
         en: [
-          "Technical leadership across 25+ web, mobile and enterprise projects",
+          "Technical leadership across 30+ web, mobile and enterprise projects",
           "Meritorious thesis on real-time data acquisition and control systems (4.6/5.0)"
         ]
       }

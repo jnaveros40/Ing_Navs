@@ -284,6 +284,22 @@ const Projects = () => {
       mainCategory: "commerceTourism",
       category: "collectiblesApp"
     },
+    {
+      id: 34,
+      title: "NovaRealm",
+      description: {
+        es: "E-commerce tecnológico con catálogo administrable, configurador de compatibilidad de hardware, motor de recomendaciones fitScore y asistente conversacional IA (Nova).",
+        en: "Tech e-commerce platform with manageable catalog, hardware compatibility configurator, fitScore recommendation engine, and AI conversational assistant (Nova)."
+      },
+      image: "/Projects/NovaRealm.jpg",
+      hoverImage: "/Projects/NovaRealmm.jpg",
+      technologies: ["Next.js", "React", "TypeScript", "NestJS", "libSQL / Turso", "IA"],
+      liveUrl: "https://nova-realm-roan.vercel.app",
+      collaborators: ["IngenieroCui"],
+      status: "ready",
+      mainCategory: "commerceTourism",
+      category: "aiCommerce"
+    },
 
     // 4. Educación, IA y Simulación 3D
     {
@@ -403,6 +419,71 @@ const Projects = () => {
       status: "ready",
       mainCategory: "edTechAI",
       category: "imageRecognition"
+    },
+    {
+      id: 32,
+      title: "AgroKaizen",
+      description: {
+        es: "Plataforma educativa y de gestión agropecuaria sostenible con catálogo de cursos, talleres, artículos técnicos, panel administrativo y autenticación segura con JWT.",
+        en: "Sustainable agribusiness EdTech platform featuring courses, workshops, technical articles, admin dashboard, and secure JWT authentication."
+      },
+      image: "/Projects/AgroKaizen.jpg",
+      hoverImage: "/Projects/AgroKaizenm.jpg",
+      technologies: ["Next.js 15", "React 19", "TypeScript", "Tailwind CSS", "Node.js", "MongoDB", "JWT"],
+      liveUrl: "https://github.com/Jaime9745/Agrokaizen",
+      isRepoLink: true,
+      collaborators: ["Jaime Rodríguez"],
+      status: "ready",
+      mainCategory: "edTechAI",
+      category: "edTechPlatform"
+    },
+    {
+      id: 33,
+      title: "FotoSearch",
+      description: {
+        es: "Aplicación móvil con Machine Learning local para clasificar y buscar fotos personales en lenguaje natural mediante MobileCLIP, ONNX Runtime e índice SQLite en el dispositivo.",
+        en: "Mobile app using on-device Machine Learning to classify and search personal photos in natural language via MobileCLIP, ONNX Runtime, and local SQLite indexing."
+      },
+      image: "/Projects/FotoSearch.jpg",
+      hoverImage: "/Projects/FotoSearchm.jpg",
+      technologies: ["Flutter", "Dart", "MobileCLIP", "ONNX Runtime", "SQLite", "FastAPI", "Python"],
+      liveUrl: "https://fotosearch-theta.vercel.app",
+      collaborators: ["IngenieroCui"],
+      status: "ready",
+      mainCategory: "edTechAI",
+      category: "imageRecognition"
+    },
+    {
+      id: 35,
+      title: "Ensamble Anvis VR",
+      description: {
+        es: "Simulador inmersivo en Realidad Virtual desarrollado en Unity 3D para entrenamiento en procedimientos de ensamble industrial paso a paso con interacción física en entorno seguro.",
+        en: "Immersive Virtual Reality simulator built in Unity 3D for step-by-step industrial assembly training with physical interaction in a safe environment."
+      },
+      image: "/Projects/Ensamble_Anvis_VR.jpg",
+      hoverImage: "/Projects/Ensamble_Anvis_VRm.jpg",
+      technologies: ["Unity 3D", "C#", "VR / XR", "Simulación 3D"],
+      liveUrl: "#",
+      collaborators: ["Alejo Ruiz"],
+      status: "ready",
+      mainCategory: "edTechAI",
+      category: "vrSimulation"
+    },
+    {
+      id: 36,
+      title: "Caja 90 VR",
+      description: {
+        es: "Experiencia interactiva en Realidad Virtual creada en Unity 3D para entrenamiento técnico operativo, manipulación de componentes y evaluación de procesos en entorno inmersivo.",
+        en: "Interactive Virtual Reality experience created in Unity 3D for technical operations training, component manipulation, and process evaluation."
+      },
+      image: "/Projects/Caja_90_VR.jpg",
+      hoverImage: "/Projects/Caja_90_VRm.jpg",
+      technologies: ["Unity 3D", "C#", "VR / XR", "Interacción 3D"],
+      liveUrl: "#",
+      collaborators: ["Alejo Ruiz"],
+      status: "ready",
+      mainCategory: "edTechAI",
+      category: "vrSimulation"
     },
 
     // 5. FinTech y Movilidad
