@@ -109,6 +109,23 @@ const Projects = () => {
       mainCategory: "enterprise",
       category: "posCommerce"
     },
+    {
+      id: 30,
+      title: "Tinticos Consultores",
+      description: {
+        es: "Plataforma LegalTech para firmas de abogados: gestión de casos con roles de administrador, abogado y cliente, asignación de abogados, carga y aprobación de documentos PDF y autenticación segura con JWT.",
+        en: "LegalTech platform for law firms: case management with admin, lawyer and client roles, lawyer assignment, PDF document upload and approval, and secure JWT authentication."
+      },
+      image: "/Projects/Tinticos_Consultores.jpg",
+      hoverImage: "/Projects/Tinticos_Consultoresm.jpg",
+      technologies: ["Vue 3", "Vuetify", "TypeScript", "Spring Boot", "Java 21", "PostgreSQL", "JWT"],
+      liveUrl: "https://github.com/Jaime9745/Tinticos_Consultores",
+      isRepoLink: true,
+      collaborators: ["Jaime Rodríguez"],
+      status: "ready",
+      mainCategory: "enterprise",
+      category: "legalTech"
+    },
 
     // 2. Salud, Bienestar y Deporte
     {
@@ -157,6 +174,23 @@ const Projects = () => {
       status: "ready",
       mainCategory: "healthSports",
       category: "homeHealth"
+    },
+    {
+      id: 31,
+      title: "QMHealthy",
+      description: {
+        es: "Sistema de autoevaluación de habilitación para IPS según la Resolución 3100 de 2019: evaluación de criterios por servicio y estándar, seguimiento de no conformidades, planes de mejora y exportación a Excel.",
+        en: "Healthcare accreditation self-assessment system for providers under Colombian Resolution 3100/2019: criteria evaluation by service and standard, non-conformity tracking, improvement plans, and Excel export."
+      },
+      image: "/Projects/QMHealthy.jpg",
+      hoverImage: "/Projects/QMHealthym.jpg",
+      technologies: ["Python", "Django", "SQLite", "Bootstrap 5", "DataTables", "SheetJS (XLSX)"],
+      liveUrl: "https://github.com/Jaime9745/QMHealthy",
+      isRepoLink: true,
+      collaborators: ["Jaime Rodríguez"],
+      status: "ready",
+      mainCategory: "healthSports",
+      category: "healthQuality"
     },
 
     // 3. Comercio, Turismo y Marcas
@@ -213,7 +247,7 @@ const Projects = () => {
         en: "Multi-role tourism PWA and marketplace to discover experiences in Cajamarca, connecting travelers, service providers, and platform admins."
       },
       image: "/Projects/Turismo_Cajamarca.jpg",
-      hoverImage: "/Projects/Turismo_Cajamarca.jpg",
+      hoverImage: "/Projects/Turismo_Cajamarcam.jpg",
       technologies: ["React", "TypeScript", "Vite", "Supabase", "Zustand", "Zod"],
       liveUrl: "https://turismo-cajamarca.vercel.app",
       status: "ready",
@@ -517,6 +551,11 @@ const Projects = () => {
             </span>
           </div>
           <p>{project.description[language]}</p>
+          {project.collaborators && project.collaborators.length > 0 && (
+            <span className="project-team">
+              {t('teamCredit')}: {project.collaborators.join(', ')}
+            </span>
+          )}
           <div className="project-tech">
             {project.technologies.map(tech => (
               <span key={tech} className="tech-tag">{tech}</span>

@@ -134,7 +134,10 @@ const translations = {
     imageRecognition: "Visión por Computadora",
     qrUtility: "Utilidad Web",
     iotHardware: "Flutter + BLE / IoT",
-    dataAutomation: "Automatización & Datos"
+    dataAutomation: "Automatización & Datos",
+    healthQuality: "Calidad & Habilitación en Salud",
+    legalTech: "LegalTech & Gestión de Casos",
+    teamCredit: "Desarrollado con"
   },
   en: {
     // Header
@@ -259,7 +262,10 @@ const translations = {
     imageRecognition: "Computer Vision",
     qrUtility: "Web Utility",
     iotHardware: "Flutter + BLE / IoT",
-    dataAutomation: "Automation & Data"
+    dataAutomation: "Automation & Data",
+    healthQuality: "Healthcare Quality & Accreditation",
+    legalTech: "LegalTech & Case Management",
+    teamCredit: "Built with"
   }
 };
 

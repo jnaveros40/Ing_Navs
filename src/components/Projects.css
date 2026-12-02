@@ -323,6 +323,19 @@
   border: 1px solid var(--primary-gold);
 }
 
+.project-team {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--dark-grey);
+  margin: -12px 0 16px;
+  letter-spacing: 0.3px;
+}
+
+.project-team::before {
+  content: '👥 ';
+}
+
 .status {
   padding: 6px 16px;
   border-radius: 20px;
