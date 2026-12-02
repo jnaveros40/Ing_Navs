@@ -57,7 +57,7 @@ const Projects = () => {
         en: "Comprehensive platform for administrative management, land parcel control, and water billing for the Usocoello land improvement district."
       },
       image: "/Projects/Usocoello.jpg",
-      hoverImage: "/Projects/UsocoelloM.jpg",
+      hoverImage: "/Projects/Usocoellom.jpg",
       technologies: ["React", "TypeScript", "Vite", "Supabase", "React Query", "XLSX"],
       liveUrl: "https://usocoello.vercel.app",
       status: "ready",
