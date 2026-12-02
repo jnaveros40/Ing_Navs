@@ -51,7 +51,8 @@ const Projects = () => {
         es: "Plataforma web institucional y e-commerce para Grupo Ceiba Colombia, organización BIC de agricultura sostenible. Incluye tienda online con carrito persistente, panel administrativo, chatbot inteligente y SEO avanzado.",
         en: "Institutional web platform and e-commerce for Grupo Ceiba Colombia, a BIC sustainable agriculture organization. Includes online store with persistent cart, admin panel, smart chatbot, and advanced SEO."
       },
-      image: "/Projects/Grupo_Ceibane.jpg",
+      image: "/Projects/Grupo_Ceiban.jpg",
+      hoverImage: "/Projects/Grupo_Ceibam.jpg",
       technologies: ["React", "TypeScript", "Material-UI", "Node.js", "PostgreSQL"],
       liveUrl: "https://grupoceibacolombia.com.co/",
       status: "ready",
@@ -331,8 +332,8 @@ const Projects = () => {
         es: "E-commerce tecnológico con catálogo administrable, configurador de compatibilidad de hardware, motor de recomendaciones fitScore y asistente conversacional IA (Nova).",
         en: "Tech e-commerce platform with manageable catalog, hardware compatibility configurator, fitScore recommendation engine, and AI conversational assistant (Nova)."
       },
-      image: "/Projects/NovaReal.jpg",
-      hoverImage: "/Projects/NovaRealmm.jpg",
+      image: "/Projects/NovaRealn.jpg",
+      hoverImage: "/Projects/NovaRealmo.jpg",
       technologies: ["Next.js", "React", "TypeScript", "NestJS", "libSQL / Turso", "IA"],
       liveUrl: "https://nova-realm-roan.vercel.app",
       status: "ready",
