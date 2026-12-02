@@ -21,8 +21,9 @@ const translations = {
     
     // Hero section
     heroTitle: "IngNavs — Ingeniería de Software",
-    heroSubtitle: "Soluciones Web, PWA, IA & Sistemas Empresariales",
+    heroSubtitle: "Sistemas Empresariales, ERP, PWA e IA a la Medida",
     heroDescription: "Diseñamos y construimos plataformas digitales modernas, escalables y a la medida para empresas, instituciones y emprendimientos.",
+    heroProof: "30+ Sistemas en Producción  ·  4+ Años de Ingeniería  ·  Colombia & Latam",
     viewProjects: "Ver Proyectos",
     contactMe: "Cotizar Proyecto",
     
@@ -34,6 +35,16 @@ const translations = {
     yearsExperience: "Años de experiencia",
     projectsCompleted: "Proyectos entregados",
     technologiesMastered: "Tecnologías en producción",
+    teamSectionTitle: "Equipo de Ingeniería Multidisciplinario",
+    teamSectionSubtitle: "Capacidades combinadas para cubrir todo el ciclo de producto digital",
+    pillarFullStackTitle: "Full Stack, Web & PWA",
+    pillarFullStackDesc: "React, Next.js, Vue 3, TypeScript, Flutter y arquitecturas cloud escalables.",
+    pillarBackendTitle: "Backend Empresarial & Datos",
+    pillarBackendDesc: "Node.js, NestJS, Spring Boot (Java 21), Django/Python, PostgreSQL y MongoDB.",
+    pillarAITitle: "Machine Learning & IA Aplicada",
+    pillarAIDesc: "Asistentes IA, visión por computadora e inferencia local on-device (ONNX / MobileCLIP).",
+    pillarVRTitle: "Simulación 3D & Realidad Virtual",
+    pillarVRDesc: "Entornos inmersivos de entrenamiento industrial en Unity 3D, C# y WebGL.",
     
     // Skills section
     skillsTitle: "Stack Tecnológico",
@@ -84,8 +95,8 @@ const translations = {
     // Projects section
     projectsTitle: "Portafolio de Soluciones",
     projectsSubtitle: "Plataformas reales desarrolladas por IngNavs con tecnologías modernas y mejores prácticas",
-    featuredTitle: "Casos de Éxito Destacados",
-    featuredSubtitle: "Soluciones en producción que impulsan negocios reales",
+    featuredTitle: "Casos de Éxito Empresarial",
+    featuredSubtitle: "Sistemas B2B y plataformas corporativas en producción que optimizan operación y ventas",
     featuredBadge: "Caso de Éxito",
     quoteSimilar: "Cotizar similar",
     whatsappFloatLabel: "Cotizar por WhatsApp",
@@ -150,8 +161,9 @@ const translations = {
     
     // Hero section
     heroTitle: "IngNavs — Software Engineering",
-    heroSubtitle: "Web Apps, PWA, AI & Enterprise Systems",
+    heroSubtitle: "Custom Enterprise Systems, ERP, PWA & AI",
     heroDescription: "We design and build modern, scalable, custom digital platforms for businesses, institutions, and startups.",
+    heroProof: "30+ Systems in Production  ·  4+ Years of Engineering  ·  Colombia & Latam",
     viewProjects: "View Projects",
     contactMe: "Request a Quote",
     
@@ -163,6 +175,16 @@ const translations = {
     yearsExperience: "Years of experience",
     projectsCompleted: "Delivered projects",
     technologiesMastered: "Technologies in production",
+    teamSectionTitle: "Multidisciplinary Engineering Team",
+    teamSectionSubtitle: "Combined capabilities covering the full digital product lifecycle",
+    pillarFullStackTitle: "Full Stack, Web & PWA",
+    pillarFullStackDesc: "React, Next.js, Vue 3, TypeScript, Flutter, and scalable cloud architectures.",
+    pillarBackendTitle: "Enterprise Backend & Data",
+    pillarBackendDesc: "Node.js, NestJS, Spring Boot (Java 21), Django/Python, PostgreSQL, and MongoDB.",
+    pillarAITitle: "Machine Learning & Applied AI",
+    pillarAIDesc: "AI assistants, computer vision, and on-device local inference (ONNX / MobileCLIP).",
+    pillarVRTitle: "3D Simulation & Virtual Reality",
+    pillarVRDesc: "Immersive industrial training environments built in Unity 3D, C#, and WebGL.",
     
     // Skills section
     skillsTitle: "Tech Stack",
@@ -213,8 +235,8 @@ const translations = {
     // Projects section
     projectsTitle: "Solutions Portfolio",
     projectsSubtitle: "Real-world platforms built by IngNavs with modern technologies and best practices",
-    featuredTitle: "Featured Case Studies",
-    featuredSubtitle: "Production-ready solutions driving real business results",
+    featuredTitle: "Enterprise Case Studies",
+    featuredSubtitle: "Production B2B systems and corporate platforms driving real operations and growth",
     featuredBadge: "Case Study",
     quoteSimilar: "Request Similar",
     whatsappFloatLabel: "Chat on WhatsApp",

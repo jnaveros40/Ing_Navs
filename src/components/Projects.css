@@ -142,17 +142,112 @@
 }
 
 .featured-section {
-  margin-bottom: 70px;
+  margin-bottom: 75px;
+  padding: 50px 34px;
+  border-radius: 24px;
+  background: var(--black-gradient);
+  border: 1px solid rgba(255, 215, 0, 0.25);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.16);
+}
+
+.featured-header h2 {
+  color: var(--pure-white);
+}
+
+.featured-header p {
+  color: #cfcfcf;
 }
 
 .featured-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(2, 1fr);
   gap: 28px;
 }
 
 .featured-card {
-  border: 2px solid var(--primary-gold);
+  background: #141418;
+  border: 1px solid rgba(255, 215, 0, 0.45);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+.featured-card .project-title-section h3 {
+  color: var(--pure-white);
+}
+
+.featured-card .project-category {
+  background: rgba(255, 215, 0, 0.12);
+  color: var(--primary-gold);
+  border-color: rgba(255, 215, 0, 0.45);
+}
+
+.featured-card .project-content p {
+  color: #c8cbd4;
+  margin-bottom: 14px;
+}
+
+.featured-card .project-team {
+  color: var(--secondary-gold);
+}
+
+.featured-card .tech-tag {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--off-white);
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+.featured-impact-list {
+  list-style: none;
+  margin: 0 0 16px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: rgba(255, 215, 0, 0.06);
+  border-left: 3px solid var(--primary-gold);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.featured-impact-list li {
+  font-size: 0.88rem;
+  color: var(--off-white);
+  line-height: 1.45;
+  padding-left: 16px;
+  position: relative;
+}
+
+.featured-impact-list li::before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  color: var(--primary-gold);
+  font-weight: 700;
+}
+
+.featured-card .project-card-actions.featured-actions {
+  border-top-color: rgba(255, 255, 255, 0.12);
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn-outline-gold {
+  background: transparent;
+  color: var(--primary-gold);
+  border: 1.5px solid var(--primary-gold);
+}
+
+.btn-outline-gold:hover {
+  background: rgba(255, 215, 0, 0.14);
+  color: var(--pure-white);
+}
+
+@media (max-width: 900px) {
+  .featured-section {
+    padding: 36px 20px;
+  }
+  .featured-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .featured-badge {

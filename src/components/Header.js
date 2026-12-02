@@ -15,16 +15,28 @@ const Header = () => {
     <header className="header">
       
       <nav className="nav">
-        <div className="nav-brand">
-          <img src="/web/icon-192.png" alt="IngNavs Logo" />
-          <h2>IngNavs</h2>
+        <div className="nav-inner">
+          <div className="nav-brand">
+            <img src="/web/icon-192.png" alt="IngNavs Logo" />
+            <h2>IngNavs</h2>
+          </div>
+
+          <div className="nav-actions">
+            <LanguageToggle />
+            <button
+              type="button"
+              className={`hamburger ${isMenuOpen ? 'hamburger-open' : ''}`}
+              onClick={() => setIsMenuOpen(!isMenuOpen)}
+              aria-label="Toggle navigation menu"
+              aria-expanded={isMenuOpen}
+            >
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+          </div>
         </div>
-        
-        <div className="nav-actions">
-          <LanguageToggle />
-          
-        </div>
-        
+
         <ul className={`nav-links ${isMenuOpen ? 'nav-links-open' : ''}`}>
           <li><a href="#experience" onClick={closeMenu}>{t('experience')}</a></li>
           <li><a href="#projects" onClick={closeMenu}>{t('projects')}</a></li>
@@ -47,6 +59,7 @@ const Header = () => {
             <a href="#projects" className="btn btn-primary">{t('viewProjects')}</a>
             <a href="#contact" className="btn btn-secondary">{t('contactMe')}</a>
           </div>
+          <p className="hero-proof">{t('heroProof')}</p>
         </div>
         <div className="hero-image">
           <div className="profile-placeholder">

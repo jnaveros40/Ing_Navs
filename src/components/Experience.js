@@ -123,12 +123,6 @@ const Experience = () => {
                         <li key={idx}>{item}</li>
                       ))}
                     </ul>
-                    
-                    <div className="technologies">
-                      {exp.technologies.map(tech => (
-                        <span key={tech} className="tech-badge">{tech}</span>
-                      ))}
-                    </div>
                   </div>
                 </div>
               </div>

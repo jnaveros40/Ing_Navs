@@ -103,6 +103,64 @@
   letter-spacing: 0.5px;
 }
 
+.team-pillars {
+  margin-top: 48px;
+}
+
+.team-pillars h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary-black);
+  margin-bottom: 8px;
+}
+
+.team-pillars-sub {
+  color: var(--dark-grey);
+  font-size: 1rem;
+  margin-bottom: 24px !important;
+}
+
+.team-pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.team-pillar-card {
+  text-align: left;
+  padding: 22px;
+  border-radius: 14px;
+  background: var(--off-white);
+  border: 1px solid var(--medium-grey);
+  border-left: 4px solid var(--primary-gold);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.team-pillar-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+}
+
+.team-pillar-card h4 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--primary-black);
+  margin-bottom: 6px;
+}
+
+.team-pillar-card p {
+  font-size: 0.92rem;
+  color: var(--dark-grey);
+  margin: 0 !important;
+  line-height: 1.55;
+}
+
+@media (max-width: 768px) {
+  .team-pillars-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 .about-image {
   display: flex;
   justify-content: center;

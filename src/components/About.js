@@ -35,6 +35,29 @@ const About = () => {
                 <span>{t('technologiesMastered')}</span>
               </div>
             </div>
+
+            <div className="team-pillars">
+              <h3>{t('teamSectionTitle')}</h3>
+              <p className="team-pillars-sub">{t('teamSectionSubtitle')}</p>
+              <div className="team-pillars-grid">
+                <div className="team-pillar-card">
+                  <h4>{t('pillarFullStackTitle')}</h4>
+                  <p>{t('pillarFullStackDesc')}</p>
+                </div>
+                <div className="team-pillar-card">
+                  <h4>{t('pillarBackendTitle')}</h4>
+                  <p>{t('pillarBackendDesc')}</p>
+                </div>
+                <div className="team-pillar-card">
+                  <h4>{t('pillarAITitle')}</h4>
+                  <p>{t('pillarAIDesc')}</p>
+                </div>
+                <div className="team-pillar-card">
+                  <h4>{t('pillarVRTitle')}</h4>
+                  <p>{t('pillarVRDesc')}</p>
+                </div>
+              </div>
+            </div>
           </div>
           {/*
           <div className="about-image">

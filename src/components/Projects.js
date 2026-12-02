@@ -4,7 +4,7 @@ import './Projects.css';
 
 const Projects = () => {
   const { t, language } = useLanguage();
-  const [activeCategory, setActiveCategory] = useState('all');
+  const [activeCategory, setActiveCategory] = useState('enterprise');
 
   const categories = [
     { id: 'all', labelKey: 'allCategories' },
@@ -22,6 +22,16 @@ const Projects = () => {
       id: 1,
       title: "InmoSofts",
       featured: true,
+      impact: {
+        es: [
+          "Administración centralizada de propiedades, clientes y contratos",
+          "Dashboard analítico en tiempo real con control de roles"
+        ],
+        en: [
+          "Centralized management of properties, clients and contracts",
+          "Real-time analytical dashboard with role-based access"
+        ]
+      },
       description: {
         es: "Sistema de gestión inmobiliaria moderno desarrollado con React y Vite. Incluye administración de propiedades, dashboard analítico, gestión de usuarios y diseño responsive con Material-UI.",
         en: "Modern real estate management system developed with React and Vite. Includes property administration, analytical dashboard, user management, and responsive Material-UI design."
@@ -37,7 +47,6 @@ const Projects = () => {
     {
       id: 2,
       title: "Grupo Ceiba Colombia",
-      featured: true,
       description: {
         es: "Plataforma web institucional y e-commerce para Grupo Ceiba Colombia, organización BIC de agricultura sostenible. Incluye tienda online con carrito persistente, panel administrativo, chatbot inteligente y SEO avanzado.",
         en: "Institutional web platform and e-commerce for Grupo Ceiba Colombia, a BIC sustainable agriculture organization. Includes online store with persistent cart, admin panel, smart chatbot, and advanced SEO."
@@ -97,6 +106,17 @@ const Projects = () => {
     {
       id: 9,
       title: "Komerizo",
+      featured: true,
+      impact: {
+        es: [
+          "Punto de venta (POS), control de inventario y clientes",
+          "Facturación automática en PDF y analítica comercial"
+        ],
+        en: [
+          "Point of Sale (POS), inventory control and customer CRM",
+          "Automated PDF invoicing and real-time sales analytics"
+        ]
+      },
       description: {
         es: "Sistema de gestión comercial y punto de venta (POS) para administración de ventas, inventario, clientes, facturación PDF y analítica en tiempo real.",
         en: "Commercial management and Point of Sale (POS) system for sales, inventory, customer management, PDF invoicing, and real-time analytics."
@@ -112,6 +132,17 @@ const Projects = () => {
     {
       id: 30,
       title: "Tinticos Consultores",
+      featured: true,
+      impact: {
+        es: [
+          "Flujo seguro Admin, Abogado y Cliente con JWT",
+          "Carga, auditoría y aprobación de documentos PDF por caso"
+        ],
+        en: [
+          "Secure Admin, Lawyer and Client workflow with JWT",
+          "Per-case PDF document upload, audit and approval"
+        ]
+      },
       description: {
         es: "Plataforma LegalTech para firmas de abogados: gestión de casos con roles de administrador, abogado y cliente, asignación de abogados, carga y aprobación de documentos PDF y autenticación segura con JWT.",
         en: "LegalTech platform for law firms: case management with admin, lawyer and client roles, lawyer assignment, PDF document upload and approval, and secure JWT authentication."
@@ -131,7 +162,6 @@ const Projects = () => {
     {
       id: 10,
       title: "Esencia Viva",
-      featured: true,
       description: {
         es: "PWA moderna para la gestión integral de un spa: reserva de citas con calendario interactivo, planes de servicios, panel administrativo y notificaciones automáticas.",
         en: "Modern PWA for comprehensive spa management: interactive appointment booking, service plans, admin dashboard, and automated notifications."
@@ -147,7 +177,6 @@ const Projects = () => {
     {
       id: 11,
       title: "Scouting Goal",
-      featured: true,
       description: {
         es: "Plataforma de scouting deportivo para análisis y seguimiento de jugadores de fútbol con estadísticas avanzadas y visualización de rendimiento.",
         en: "Sports scouting platform for tracking and analyzing soccer players with advanced statistics and performance visualization."
@@ -178,6 +207,17 @@ const Projects = () => {
     {
       id: 31,
       title: "QMHealthy",
+      featured: true,
+      impact: {
+        es: [
+          "Autoevaluación normativa Res. 3100/2019 por servicio y estándar",
+          "Seguimiento de no conformidades y exportación a Excel"
+        ],
+        en: [
+          "Resolution 3100/2019 accreditation audit by service and standard",
+          "Non-conformity tracking and Excel reporting"
+        ]
+      },
       description: {
         es: "Sistema de autoevaluación de habilitación para IPS según la Resolución 3100 de 2019: evaluación de criterios por servicio y estándar, seguimiento de no conformidades, planes de mejora y exportación a Excel.",
         en: "Healthcare accreditation self-assessment system for providers under Colombian Resolution 3100/2019: criteria evaluation by service and standard, non-conformity tracking, improvement plans, and Excel export."
@@ -375,34 +415,6 @@ const Projects = () => {
       status: "ready",
       mainCategory: "edTechAI",
       category: "webglSimulation"
-    },
-    {
-      id: 22,
-      title: "FAC Ensamble VR",
-      description: {
-        es: "Simulador de ensamblaje industrial y aeronáutico en Realidad Virtual desarrollado en Unity con XR Interaction Toolkit.",
-        en: "Industrial and aeronautical assembly simulator in Virtual Reality built with Unity and XR Interaction Toolkit."
-      },
-      image: "/Projects/FAC_Ensamble_VR.png",
-      technologies: ["Unity", "C#", "XR Interaction Toolkit", "VR"],
-      liveUrl: "#",
-      status: "ready",
-      mainCategory: "edTechAI",
-      category: "vrSimulation"
-    },
-    {
-      id: 23,
-      title: "WasteV4 VR",
-      description: {
-        es: "Experiencia interactiva en Realidad Virtual enfocada en educación ambiental y clasificación de residuos con seguimiento de manos.",
-        en: "Virtual Reality interactive experience focused on environmental education and waste sorting with hand tracking."
-      },
-      image: "/Projects/WasteV4_VR.png",
-      technologies: ["Unity", "C#", "XR Hands", "VR"],
-      liveUrl: "#",
-      status: "ready",
-      mainCategory: "edTechAI",
-      category: "vrSimulation"
     },
     {
       id: 25,
@@ -627,22 +639,41 @@ const Projects = () => {
             </span>
           </div>
           <p>{project.description[language]}</p>
+          {isFeatured && project.impact && project.impact[language] && (
+            <ul className="featured-impact-list">
+              {project.impact[language].map((item, idx) => (
+                <li key={idx}>{item}</li>
+              ))}
+            </ul>
+          )}
           {project.collaborators && project.collaborators.length > 0 && (
             <span className="project-team">
               {t('teamCredit')}: {project.collaborators.join(', ')}
             </span>
           )}
-          <div className="project-tech">
-            {project.technologies.map(tech => (
-              <span key={tech} className="tech-tag">{tech}</span>
-            ))}
-          </div>
-          <div className="project-card-actions">
+          {!isFeatured && (
+            <div className="project-tech">
+              {project.technologies.map(tech => (
+                <span key={tech} className="tech-tag">{tech}</span>
+              ))}
+            </div>
+          )}
+          <div className={`project-card-actions ${isFeatured ? 'featured-actions' : ''}`}>
+            {isFeatured && project.liveUrl && project.liveUrl !== '#' && (
+              <a
+                href={project.liveUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-sm btn-outline-gold"
+              >
+                {project.isRepoLink ? t('viewRepo') : t('viewApp')}
+              </a>
+            )}
             <a
               href={getQuoteUrl(project.title)}
               target="_blank"
               rel="noopener noreferrer"
-              className="quote-link"
+              className={isFeatured ? 'btn btn-sm btn-primary' : 'quote-link'}
             >
               {t('quoteSimilar')} →
             </a>
