@@ -587,9 +587,45 @@
 
 /* Responsive */
 @media (max-width: 768px) {
+  .featured-section {
+    padding: 26px 14px;
+    margin-bottom: 42px;
+    border-radius: 18px;
+  }
+
+  .projects-header {
+    margin-bottom: 28px;
+  }
+
+  .projects-header h2 {
+    font-size: 1.85rem;
+  }
+
+  .projects-header p {
+    font-size: 1rem;
+  }
+
+  .projects-filters {
+    gap: 8px;
+    margin-bottom: 28px;
+  }
+
+  .filter-btn {
+    padding: 7px 12px;
+    font-size: 0.82rem;
+  }
+
   .projects-grid {
     grid-template-columns: 1fr;
-    gap: 20px;
+    gap: 18px;
+  }
+
+  .project-image {
+    height: 185px;
+  }
+
+  .project-content {
+    padding: 18px;
   }
   
   .project-header {
