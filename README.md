@@ -298,8 +298,8 @@ git push origin feature/AmazingFeature
 <a href="https://ingnavs.vercel.app/">
 <img src="https://img.shields.io/badge/🌐_Portfolio-ingnavs.vercel.app-4CAF50?style=for-the-badge" alt="Portfolio">
 </a>
-<a href="mailto:jnaveros40@gmail.com">
-<img src="https://img.shields.io/badge/_Email-jnaveros40@gmail.com-D44638?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+<a href="mailto:ingnavs2000@gmail.com">
+<img src="https://img.shields.io/badge/_Email-ingnavs2000@gmail.com-D44638?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
 </a>
 </p>
 

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useLanguage } from '../contexts/LanguageContext';
-import './Contact.css';              
+import './Contact.css';
 
 const Contact = () => {
   const { t, language } = useLanguage();
@@ -79,7 +79,7 @@ const Contact = () => {
           <h2>{t('contactTitle')}</h2>
           <p>{t('contactSubtitle')}</p>
         </div>
-        
+
         <div className="contact-content">
           <div className="contact-info">
             <div className="info-card">
@@ -88,7 +88,7 @@ const Contact = () => {
                 <span className="icon">📧</span>
                 <div>
                   <h4>{t('emailLabel')}</h4>
-                  <a href="mailto:jnaveros40@gmail.com" className="contact-link">jnaveros40@gmail.com</a>
+                  <a href="mailto:ingnavs2000@gmail.com" className="contact-link">ingnavs2000@gmail.com</a>
                 </div>
               </div>
               <div className="info-item whatsapp-item">
@@ -103,7 +103,7 @@ const Contact = () => {
                 </div>
               </div>
 
-              
+
               <div className="info-item">
                 <span className="icon">📍</span>
                 <div>
@@ -112,7 +112,7 @@ const Contact = () => {
                 </div>
               </div>
             </div>
-            
+
             <div className="social-links">
               <h3>{t('followMe')}</h3>
               <div className="social-grid">
@@ -122,14 +122,14 @@ const Contact = () => {
                 <a href="https://www.linkedin.com/in/juan-guillermo-naveros-jimenez-38b0ba185/" target="_blank" rel="noopener noreferrer" className="social-link">
                   <span>LinkedIn</span>
                 </a>
-                
+
                 <a href="https://www.instagram.com/jnaveros40?igsh=MWNhMHpyZjhzanpvMg==" target="_blank" rel="noopener noreferrer" className="social-link">
                   <span>Instagram</span>
                 </a>
               </div>
             </div>
           </div>
-          
+
           <div className="contact-form-container">
             <form className="contact-form" onSubmit={handleSubmit}>
               <div className="form-group">
@@ -143,7 +143,7 @@ const Contact = () => {
                   required
                 />
               </div>
-              
+
               <div className="form-group">
                 <label htmlFor="email">{t('emailFieldLabel')}</label>
                 <input
@@ -155,7 +155,7 @@ const Contact = () => {
                   required
                 />
               </div>
-              
+
               <div className="form-row-2">
                 <div className="form-group">
                   <label htmlFor="projectType">{t('projectTypeLabel')}</label>
@@ -187,7 +187,7 @@ const Contact = () => {
                   </select>
                 </div>
               </div>
-              
+
               <div className="form-group">
                 <label htmlFor="message">{t('messageLabel')}</label>
                 <textarea
@@ -200,7 +200,7 @@ const Contact = () => {
                   required
                 ></textarea>
               </div>
-              
+
               <div className="contact-form-actions">
                 <button type="submit" className="btn btn-primary">
                   {t('sendMessage')}

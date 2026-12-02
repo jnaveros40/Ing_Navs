@@ -51,7 +51,7 @@ Auditoría completa de los archivos donde actualmente aparece el nombre personal
 ### 1.6 Contacto ([`src/components/Contact.js`](src/components/Contact.js))
 - [x] Mensaje predeterminado de WhatsApp (líneas 29–31): Cambiar *"Hola Juan, me interesa conocer más sobre tus servicios..."* → *"Hola IngNavs, me interesa cotizar un proyecto / conocer más sobre sus servicios..."*.
 - [x] `contactTitle` / `followMe` / `messageSent`: Pasar a plural (*"Contáctanos"*, *"Síguenos en"*, *"¡Mensaje enviado! Nuestro equipo te contactará pronto."*).
-- [x] Revisar correo (`jnaveros40@gmail.com` o correo corporativo si se crea uno) y enlaces sociales (GitHub, LinkedIn, Instagram).
+- [x] Revisar correo (`ingnavs2000@gmail.com` o correo corporativo si se crea uno) y enlaces sociales (GitHub, LinkedIn, Instagram).
 - [ ] *(Opcional técnico)* El formulario de contacto actualmente solo muestra un `alert()` en consola; definir si se conecta a **EmailJS**, **Formspree** o envío directo a WhatsApp.
 Envio directo a Whastapp con la informacion del formulario
 
