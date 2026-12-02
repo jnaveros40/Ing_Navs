@@ -214,37 +214,72 @@
 /* Responsive */
 @media (max-width: 768px) {
   .experience {
-    padding: 60px 0;
+    padding: 36px 0;
+  }
+
+  .experience-header {
+    margin-bottom: 28px;
   }
   
   .experience-header h2 {
-    font-size: 2.2rem;
+    font-size: 1.8rem;
+    margin-bottom: 12px;
+  }
+
+  .experience-header p {
+    font-size: 0.96rem;
   }
   
   .experience-timeline::before {
-    left: 20px;
+    left: 10px;
     box-shadow: 0 0 15px rgba(212, 175, 55, 0.2);
   }
   
   .timeline-item {
     width: 100%;
     left: 0 !important;
-    padding-left: 60px;
-    padding-right: 20px;
+    padding-left: 34px;
+    padding-right: 6px;
+    margin-bottom: 18px;
   }
   
   .timeline-item::before {
-    left: 10px !important;
+    left: 2px !important;
     right: auto !important;
-    width: 16px;
-    height: 16px;
+    width: 14px;
+    height: 14px;
   }
   
   .experience-card {
-    padding: 25px;
+    padding: 18px;
   }
   
   .card-header h3 {
-    font-size: 1.3rem;
+    font-size: 1.15rem;
+    margin-bottom: 8px;
+  }
+
+  .company-info h4 {
+    font-size: 1rem;
+    margin-bottom: 4px;
+  }
+
+  .period, .location {
+    font-size: 12.5px;
+  }
+
+  .card-body {
+    margin-top: 12px;
+  }
+
+  .description {
+    margin-bottom: 0;
+  }
+
+  .description li {
+    font-size: 0.9rem;
+    line-height: 1.48;
+    margin-bottom: 6px;
+    padding-left: 18px;
   }
 }
